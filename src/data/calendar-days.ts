@@ -1,0 +1,538 @@
+import "server-only";
+import type { AdventDayContent } from "@/lib/types";
+
+/**
+ * All 24 Newport, South Wales Christmas entries.
+ * This module is strictly server-only; future days are never serialized
+ * to the browser until midnight Europe/London on their respective day.
+ *
+ * To add your own archival scans from Newport Cornucopia, place images in
+ * `public/images/days/day-01.jpg` etc. and set `illustration.imageUrl`.
+ */
+export const ADVENT_DAYS: readonly AdventDayContent[] = [
+  {
+    day: 1,
+    category: "news",
+    era: "December 1830",
+    title: "The Forgotten Christmas Apple Tree",
+    location: "Between Newport and Pontypool (Caerleon)",
+    summary:
+      "A nostalgic 1830 letter recalls a vanished local tradition of gifting a wooden tree adorned with holly, apples, oats, and raisins.",
+    story: [
+      'In a letter to the Monmouthshire Merlin, a writer signed "Viator" reminisces about an unusual Christmas tradition from their childhood in a small parish on the road between Newport and Pontypool. At Christmas-time, local villagers would present a humble, handcrafted offering at the door of the writer’s paternal mansion, receiving a generous bounty from the writer\'s father in return. This unique object was a slightly made wooden "tree"—resembling a coat-and-hat stand—with an apple fixed to each branch. Every apple was stuck full of oaten grains like a larded capon, with a small raisin attached to each grain, and the whole tree was ornamented with sprigs of holly.',
+      "Having returned to the area after a twenty-year absence, the writer lamented that most of the older parishioners had passed away, and with them, all trace and recollection of this custom. Hoping to uncover its origins, the writer asked the paper’s readers if a similar offering was ever presented elsewhere in the country, or if it was the ingenious invention of a local villager—either as a gesture of gratitude for past favours, or as a dignified way to receive charity without having to beg.",
+    ],
+    sourceNote: "Monmouthshire Merlin, 25th December, 1830",
+    sourceUrl: "https://newspapers.library.wales/view/3391011/3391014/25/",
+    illustration: {
+      motif: "tree",
+      accent: "#6b9e78",
+      caption:
+        'Villagers present a traditional wooden "tree" adorned with holly and raisin-studded apples at a mansion doorstep in 1830.',
+      imageUrl: "/images/days/day-01.jpg",
+    },
+  },
+  {
+    day: 2,
+    category: "advert",
+    era: "December 1856",
+    title: "A Victorian Feast: Newport's Bountiful Christmas Market",
+    location: "Commercial Street & High Street, Newport",
+    summary:
+      'Local butchers and merchants compete for the holiday trade, proudly advertising prime cuts, "prize" beasts, and festive game.',
+    story: [
+      'In December 1856, the newspaper columns of Newport were filled with festive announcements from local butchers and merchants vying for the town’s Christmas trade. Shopkeepers on Commercial Street and High Street, such as Isaac Moses of Bassaleg and Robert Duckham, proudly advertised a lavish abundance of "Christmas Fare" and "The Roast Beef of Old England." Rather than anonymous cuts, the merchants competed by naming the notable local breeders and estates their prime livestock came from—most notably including "prize animals" from the prestigious Tredegar Agricultural Show and beasts bred by prominent figures like Sir Charles Morgan and the Rev. Freke Lewis. From prize heifers and grass-fed oxen to "fat wether sheep" and prime pigs, the market offered the very best of local livestock.',
+      'Beyond the butchers, merchants like Charles Townsend at 36 High Street were expanding the Christmas feast with his "Game, Poultry, Fish, & Fruit Warehouse," promising a fresh, constant supply direct from Hull and London. For those looking for smaller holiday delights, George Bateson, a pork butcher at 58 Commercial Street, even boasted of his "prize pig" alongside a "Ginger Beer and Lemonade" trade. These bustling advertisements paint a rich picture of Victorian holiday feasts, where provenance and prize-winning pedigree were everything, and Newport’s streets came alive with the sights and sounds of festive preparation.',
+    ],
+    sourceNote: "Monmouthshire Merlin, 20th December, 1856",
+    sourceUrl: "https://newspapers.library.wales/view/3397139/3397143/25/",
+    illustration: {
+      motif: "market",
+      accent: "#c94c4c",
+      caption:
+        "Bustling crowds gather on Newport's snow-dusted streets as local butchers and merchants proudly display their prize-winning Christmas meats and festive goods in December 1856.",
+      imageUrl: "/images/days/day-02.jpg",
+    },
+  },
+  {
+    day: 3,
+    category: "news",
+    era: "December 1870",
+    title: "Decking the Churches: Newport's Victorian Christmas Tradition",
+    location: "Churches across Newport and Maindee",
+    summary:
+      "A tour of Newport's churches in 1870 reveals how local congregations—led largely by the town's women—transformed their sanctuaries with evergreens, berries, and crimson-and-white scriptural banners.",
+    story: [
+      'By 1870, the elaborate Christmas decoration of churches had become a cherished seasonal spectacle across Newport and Maindee. Writing in December 1870, a local correspondent noted that while overall displays that year were slightly less ornate than in previous seasons, "willing hearts and ready hands—principally it must be admitted, of the fair sex" had ensured the town\'s places of worship were festively dressed with holly, ivy, everlasting flowers, and bold biblical texts.',
+    ],
+    highlights: [
+      {
+        heading: "St Woollos",
+        text: 'Referred to as the "Mother Church," St Woollos had a more understated display than usual because the Vicar was away discharging Canon duties at Llandaff and several regular female decorators were unavailable. However, a small group of volunteer ladies—assisted by Mr Adams—stepped in at a late hour on Christmas Eve to complete part of the design. They wreathed the nave arches and column capitals in plain evergreens, placed two bold Maltese crosses over the nave arches, hung a white star on a blue ground at the apex of the chancel arch flanked by Pastoral Crosses, and decorated the gas standards and lectern—the latter dressed in holly and ivy on red cloth.',
+      },
+      {
+        heading: "St Mark's Church",
+        text: 'Decorated "quietly, but effectively" by school teachers and pupils under the direction of the Misses Middleton and Misses Berrill, despite initial trouble sourcing enough evergreens. The chancel was panelled in evergreens with a central scroll reading "For the Word was made flesh," while the windows were bordered with laurel and the pulpit and reading desk featured white wool lettering on a scarlet ground. Agnes Price and Pasher Porter took charge of neatly dressing the organ.',
+      },
+      {
+        heading: "St Paul's Church",
+        text: 'Praised for its "delicate taste and discrimination," the work of a large committee of local ladies aided by the Rev. J. T. Wrenford and several gentlemen. Long texts in white letters on a deep crimson ground ran along the gallery walls, while evergreen festoons alternated with shields bearing crowns, stars, and the Greek Alpha and Omega. The baptistry was a particular highlight, with water lilies springing from an evergreen-covered font above the words "Feed my lambs".',
+      },
+      {
+        heading: "Trinity Church, Pillgwenlly",
+        text: 'Decorated in the traditional style, with evergreen-framed windows, "The Bright and Morning Star" inscribed over the chancel arch, and a blue banner bearing a red cross and gold stars hanging from the reading desk. Further banners and scriptural texts adorned the singers\' gallery, organ, and baptismal font.',
+      },
+      {
+        heading: "St John's, Maindee",
+        text: 'Hailed for sustaining its local fame for "artistic elaboration," thanks to Mrs Logan, Mrs and Miss Newman, and their fellow decorators. The church was richly embellished with evergreen trellis work, variegated holly, scarlet berries, everlasting flowers, and even dyed rice. A large Star of Bethlehem hung from the chancel arch, gas lamps were encircled with wreaths, and the east window was framed with illuminated ribbons, crosses, and a deep blue anchor.',
+      },
+      {
+        heading: "The Roman Catholic Church",
+        text: 'Noted briefly at the close of the report as being "adorned with the profuseness and taste customary at this season of the year," presenting "a very imposing appearance" especially when lit up.',
+      },
+    ],
+    sourceNote: "Monmouthshire Merlin, 29th December, 1866",
+    sourceUrl: "https://newspapers.library.wales/view/3439410/3439414/49/",
+    illustration: {
+      motif: "cathedral",
+      accent: "#6b9e78",
+      caption:
+        "The Norman nave of St Woollos Church dressed for Christmas in 1870, with evergreen-wreathed arches, Maltese crosses, and illuminated gas standards.",
+      imageUrl: "/images/days/day-03.jpg",
+    },
+  },
+  {
+    day: 4,
+    category: "news",
+    era: "December 1875",
+    title: "Mud, Mirth, and Pantomime: Christmastide in 1875",
+    location: "Newport",
+    summary:
+      "Despite muddy, unseasonably mild weather replacing the previous year's snow, Newport celebrated Christmas 1875 with bustling markets, pantomime at the Victoria Hall, and charity for the poor.",
+    story: [
+      'Unlike the snowy, ice-bound Christmas of 1874, December 1875 in Newport saw the "ice-king" vanquished by mud and mist. While Father Christmas\'s beard dripped with moisture rather than icicles, the mild, dry weather on Christmas Day itself was welcomed as a blessing that spared the town\'s poorest residents from biting winter hardship. Visitors poured into Newport by train—giving the local Tramway Company brisk business—while butchers, poulterers, and confectioners along Commercial Street, High Street, and Baneswell Road filled their shops with prime meats and festive treats. Even though "hill folk" arriving for the Friday Christmas market had little money to spare, good trade was done across the town.',
+      'Entertainment and goodwill rounded out the holiday season. On Christmas Eve, a lively audience gathered at the Victoria Hall for a well-received performance of the pantomime "Little Lalla Rookh, or Harlequin Prince Feramorz," while Mr. Ernest Ewins performed a recital on the Grand Organ at the Royal Albert Hall. Meanwhile, the less fortunate were warmly remembered: at the Newport Workhouse, the master Mr. Needham oversaw a bountiful Christmas meal in a dining hall decked with evergreens, and Mrs. W. G. Cartwright gifted the children a Christmas tree laden with toys alongside oranges and sweets. Elsewhere, similar provisions were made at the Caerleon Schools, and Mr. G. W. Jones supplied beef for the Christmas dinners of the poor attending the Wesleyan chapel on Commercial Street.',
+    ],
+    sourceNote: "Monmouthshire Merlin, 31st December, 1875",
+    sourceUrl: "https://newspapers.library.wales/view/3441592/3441597/36/",
+    illustration: {
+      motif: "theatre",
+      accent: "#7ea8be",
+      caption:
+        'A festive audience fills the galleries of Newport\'s Victoria Hall on Christmas Eve 1875 for the pantomime "Little Lalla Rookh, or Harlequin Prince Feramorz."',
+      imageUrl: "/images/days/day-04.jpg",
+    },
+  },
+  {
+    day: 5,
+    category: "news",
+    era: "January 1876",
+    title: "Mischievous Carol Singers and the Stolen Thermometer",
+    location: "Maindee, Newport",
+    summary:
+      "Two young Maindee carol singers found themselves before the magistrates after stealing, smashing, and discarding a neighbour's thermometer on Christmas Day.",
+    story: [
+      "Not every festive visit brought good cheer in Victorian Newport. In early January 1876, two youngsters—twelve-year-old Henry Day and ten-year-old William Loman—were brought before the magistrates following a bout of Christmas Day mischief in Maindee. While singing carols outside the residence of Mr. Samuel Batchelor, the pair took a fancy to a thermometer hanging beside the front door, promptly made off with it, smashed it, and tossed the remains into Mr. Earl’s garden.",
+      "Fortunately for the young culprits, Mr. Batchelor showed seasonal goodwill and declined to press the charge. The boys' fathers also appeared before the bench to express their regret over their children's behaviour, though the court still made sure the escapade carried a sting—ordering both lads to pay five shillings each.",
+    ],
+    sourceNote: "Monmouthshire Merlin, 7th January, 1876",
+    sourceUrl: "https://newspapers.library.wales/view/3441602/3441605/8/",
+    illustration: {
+      motif: "carols",
+      accent: "#b56576",
+      caption:
+        "Two young carol singers make off with a thermometer from a Maindee doorstep on Christmas Day 1875.",
+      imageUrl: "/images/days/day-05.jpg",
+    },
+  },
+  {
+    day: 6,
+    category: "news",
+    era: "January 1869",
+    title: "Tea, Oranges, and Hymns at the Ragged School",
+    location: "Melon Street / Lower Dock Street, Newport",
+    summary:
+      "One hundred children and parents enjoyed a festive Christmas tea at Newport's Wesleyan Methodist Sunday Ragged School, complete with prizes for perfect attendance and a missionary's address on China.",
+    story: [
+      "In late December 1868, around one hundred children and parents gathered at Newport's Wesleyan Methodist Sunday Ragged School for their annual Christmas treat of tea, cake, and oranges. Funded entirely through special subscriptions raised by members of the Methodist and other local congregations—rather than the school's ordinary funds—the evening was attended by several visitors. After tea, the children sang select pieces and listened to addresses from local figures including Messrs. Garrett, Sharland, Morris, and Sharem, alongside the town's Wesleyan minister, the Rev. J. S. Parkes.",
+      "Having previously served as a missionary in China, the Rev. Parkes captivated the room by speaking on Chinese language and customs, drawing repeated rounds of loud applause—particularly when he sang a hymn demonstrating the tone, action, and language of the people. To round off the evening, Messrs. Sharland and Sharem presented Bibles and other rewards to seven pupils who had been the most regular attenders over the year, including two dedicated youngsters who had not missed a single morning or afternoon session.",
+    ],
+    sourceNote: "Monmouthshire Merlin, 2nd January, 1869",
+    sourceUrl: "https://newspapers.library.wales/view/3438156/3438163/43/",
+    illustration: {
+      motif: "party",
+      accent: "#d4a853",
+      caption:
+        "Families and pupils gather outside the steep-gabled Wesleyan Methodist Sunday Ragged School in Newport for its annual Christmas treat in 1868.",
+      imageUrl: "/images/days/day-06.jpg",
+    },
+  },
+  {
+    day: 7,
+    category: "news",
+    era: "January 1868",
+    title: "Roast Beef, Plum Pudding, and Oranges at the Workhouse",
+    location: "Newport Union Workhouse & Caerleon Industrial Schools",
+    summary:
+      "Inmates at the Newport Union Workhouse and children at the Caerleon Industrial Schools enjoyed a traditional Christmas dinner in 1867—with oranges replacing beer for the youngsters.",
+    story: [
+      'On Christmas Day 1867, the inmates of the Newport Union Workhouse and the children at the Industrial Schools in Caerleon were treated to a traditional festive dinner of roast beef, plum pudding, and beer. In keeping with Victorian temperance sensibilities for the young, however, the children were supplied with oranges instead of "the product of malt and hops".',
+      'Even those confined to the workhouse hospital were not left out, being permitted to join in the seasonal treat under the direction of the medical officer. According to the Monmouthshire Merlin, all were "highly gratified" by the occasion, and the day passed harmoniously with nothing occurring to disturb the general enjoyment.',
+    ],
+    sourceNote: "Monmouthshire Merlin, 4th January, 1868",
+    sourceUrl: "https://newspapers.library.wales/view/3442219/3442222/14/",
+    illustration: {
+      motif: "party",
+      accent: "#a44a3f",
+      caption:
+        "Inmates at the Newport Union Workhouse sit down to a Christmas Day dinner of roast beef, plum pudding, and beer, while children receive oranges in 1867.",
+      imageUrl: "/images/days/day-07.jpg",
+    },
+  },
+  {
+    day: 8,
+    category: "news",
+    era: "January 1867",
+    title: "Silent Bells and a Sidelong Dig at the Six Bells",
+    location: "St Woolos Church & Stow Hill, Newport",
+    summary:
+      "An irate Newport resident complains that St Woolos's bell-ringers gladly took his Christmas-box donation—then failed to ring in the New Year, possibly having been distracted by the pub across the road.",
+    story: [
+      'On New Year\'s Day 1867, an exasperated resident signing off as "A Stickler for our Good Old Customs" wrote to the Monmouthshire Merlin to lament the sudden abandonment of a cherished tradition at St Woolos Church: ringing the old year out and the new year in. What particularly irked the correspondent was that the bell-ringers had shown no hesitation in keeping up another seasonal custom—collecting their annual "Christmas-box". Shortly before midnight on New Year\'s Eve, when the merry peals were supposed to drive away "ghosts and hobgoblins," a loud knock came at the writer\'s door with a subscription book headed "Christmas-box for the bell-ringers of St Woolos". Having willingly paid his contribution, the writer and his family sat up waiting for the first music of 1867, only to listen in vain for over an hour before retiring to bed feeling thoroughly swindled.',
+      'Vowing it would be a very long time before the St Woolos ringers got another Christmas-box out of him—and urging fellow townsfolk to follow suit—the writer closed with a wry theory about where the men had actually ended up. "Possibly the ringers may have mistaken the \'Six Bells\' for the seven," he remarked, a pointed nod to the Six Bells inn standing directly opposite the church gates on Stow Hill.',
+    ],
+    sourceNote: "Monmouthshire Merlin, 5th January, 1867",
+    sourceUrl: "https://newspapers.library.wales/view/3402552/3402562/69/",
+    illustration: {
+      motif: "bells",
+      accent: "#6b9e78",
+      caption:
+        "While the tower of St Woolos stands silent on New Year's Eve 1866, the bell-ringers head instead toward the welcoming glow of the Six Bells pub across Stow Hill.",
+      imageUrl: "/images/days/day-08.jpg",
+    },
+  },
+  {
+    day: 9,
+    category: "news",
+    era: "Post-War Decades",
+    title: "When Father Christmas Arrived in Newport",
+    location: "Newport Town Centre & Riverfront",
+    summary:
+      "Newspaper reports of Santa's grand November and December arrivals—from vintage carriages to festive street parades.",
+    story: [
+      "Each year, the local press faithfully chronicled Father Christmas's official arrival in Newport. Whether stepping off a train at Newport High Street Station, riding through town in a horse-drawn coach, or waving from a decorated lorry, his arrival drew crowds of hundreds.",
+      "Store grottos quickly opened their velvet curtains, with children queueing patiently up wooden staircases to receive a small wrapped parcel and a whispered promise of good behaviour.",
+      "Old Argus photographs show rows of wide-eyed youngsters in knitted balaclavas and duffle coats, clutching their prized tickets to meet the man in red.",
+    ],
+    sourceNote: "South Wales Argus Winter Parade Reports",
+    illustration: {
+      motif: "santa",
+      accent: "#c94c4c",
+      caption: "Crowds welcoming Father Christmas to Newport town centre.",
+    },
+  },
+  {
+    day: 10,
+    category: "photo",
+    era: "Early–Mid 20th Century",
+    title: "Snowy Stow Hill & St Woolos Cathedral",
+    location: "Stow Hill, Newport",
+    summary:
+      "Winter snowfall blanketing the steep climb up Stow Hill toward Newport's ancient Norman-and-Saxon cathedral.",
+    story: [
+      "Rising sharply above the town centre, Stow Hill has always tested winter boots and horse-drawn carts alike whenever snow settles over Newport.",
+      "At its summit stands St Woolos Cathedral, whose tower has overlooked the Usk estuary for centuries. In December, the churchyard trees and stone walls catch the snow, framing views across the rooftops toward the Bristol Channel.",
+      "Inside, generations of Newport residents have gathered for Nine Lessons and Carols, stepping out afterward into crisp, quiet winter air high above the town.",
+    ],
+    sourceNote: "Newport Cornucopia — Stow Hill Winter Views",
+    illustration: {
+      motif: "cathedral",
+      accent: "#7ea8be",
+      caption: "St Woolos Cathedral tower rising above snowy Stow Hill.",
+    },
+  },
+  {
+    day: 11,
+    category: "advert",
+    era: "1950s–1960s",
+    title: "A Modern Christmas: Radios, Record Players & Appliances",
+    location: "Bridge Street & Commercial Road",
+    summary:
+      "Post-war Newport electrical dealers promising 'a brighter, musical Christmas' with radiograms, transistor sets, and easy weekly terms.",
+    story: [
+      "By the late 1950s, post-war austerity was giving way to a wave of shiny consumer technology—and Newport's electrical shops filled the December newspapers with bold, optimistic artwork.",
+      "Dealers along Bridge Street and Commercial Street advertised Bakelite radios, portable record players for teenagers' bedrooms, and gleaming electric kettles 'for Mother's Christmas Morning.'",
+      "Many adverts highlighted 'No Deposit, Easy Weekly Terms,' allowing working families to bring home a radiogram in time for the Queen's Christmas broadcast.",
+    ],
+    sourceNote: "1950s South Wales Electrical Trade Adverts",
+    illustration: {
+      motif: "radio",
+      accent: "#d4a853",
+      caption: "Post-war radiogram & transistor gift advertisement.",
+    },
+  },
+  {
+    day: 12,
+    category: "news",
+    era: "1950s–1980s",
+    title: "Workingmen's Club Children's Christmas Parties",
+    location: "Pill Con Club, Stow Hill & Local Halls",
+    summary:
+      "Tissue-wrapped selection boxes, a shiny orange, and games at the legendary children's parties hosted by Newport's workingmen's clubs.",
+    story: [
+      "If town-centre shops supplied the spectacle, Newport's workingmen's clubs and social halls supplied the heart of community Christmas.",
+      "At places like the Pill Con Club, Stow Hill Labour Club, and neighbourhood institutes across the town, committees spent months raising funds for the annual children's Christmas party.",
+      "Long trestle tables groaned with jelly, blancmange, and triangular sandwiches, followed by musical chairs and a visit from Father Christmas—who handed every child a selection box wrapped in tissue paper and a traditional Christmas orange.",
+    ],
+    sourceNote: "Newport Community & Club Heritage Memories",
+    illustration: {
+      motif: "party",
+      accent: "#a44a3f",
+      caption: "Trestle tables, paper chains, and selection boxes.",
+    },
+  },
+  {
+    day: 13,
+    category: "photo",
+    era: "1960s–1990s",
+    title: "John Frost Square & The Civic Christmas Tree",
+    location: "John Frost Square, Newport",
+    summary:
+      "Generations of Newport families posing beside the towering civic Christmas tree at the heart of the modernised town centre.",
+    story: [
+      "Opened in the late 1960s as part of Newport's post-war redevelopment, John Frost Square quickly became the new focal point for the town's official Christmas tree and lights switch-on.",
+      "Every November and December, a towering Norway spruce rose above the square, draped in hundreds of coloured bulbs that reflected in the surrounding shop windows.",
+      "Countless family photo albums across Newport hold snapshots taken beside the railings of that tree—bundled-up toddlers, proud grandparents, and shopping bags piled at their feet.",
+    ],
+    sourceNote: "Newport Cornucopia — Civic Square Memories",
+    illustration: {
+      motif: "tree",
+      accent: "#6b9e78",
+      caption: "The civic Christmas tree shining in John Frost Square.",
+    },
+  },
+  {
+    day: 14,
+    category: "advert",
+    era: "1920s–1950s",
+    title: "Newport Tailors, Drapers & Winter Overcoats",
+    location: "High Street & Westgate",
+    summary:
+      "Crisp line-drawn adverts for heavy wool overcoats, silk ties, and festive millinery from Newport's finest outfitters.",
+    story: [
+      "Christmas in earlier decades was as much about stepping out in sharp winter attire as it was about exchanging parcels. Newport's outfitters and drapers advertised heavily in early December to catch bespoke tailoring orders before the holiday.",
+      "Elegantly illustrated newspaper boxes showcased belted tweed overcoats, fur-trimmed capes, and 'Pure Silk Ties in Presentation Boxes—The Gift Every Gentleman Appreciates.'",
+      "Fitting rooms stayed busy right up to Christmas Eve as customers collected pressed suits ready for church services and family dinners.",
+    ],
+    sourceNote: "Newport Outfitter & Draper Print Archive",
+    illustration: {
+      motif: "tailor",
+      accent: "#b56576",
+      caption: "Classic winter overcoat illustration from High Street.",
+    },
+  },
+  {
+    day: 15,
+    category: "news",
+    era: "19th Century",
+    title: "A Victorian Winter Beside Newport Castle",
+    location: "Castle Green & River Usk",
+    summary:
+      "How the medieval riverfront ruins looked during 19th-century winters as steam packets, coal wharves, and festive travellers passed by.",
+    story: [
+      "Standing sentinel beside the town bridge since the 14th century, Newport Castle's weathered stone towers watched the town transform from a quiet medieval port into a booming Victorian industrial hub.",
+      "December accounts from the 1800s paint a vivid contrast: the ancient castle walls dusted with frost on one side, and the clatter of railway wagons, coal wharves, and bustling riverfront inns on the other.",
+      "Even as factories and foundries worked hard through winter, church bells from across the Usk rang out over the castle ruins to mark Christmas Day.",
+    ],
+    sourceNote: "19th-Century Newport Riverfront Chronicles",
+    illustration: {
+      motif: "castle",
+      accent: "#7ea8be",
+      caption: "Newport Castle towers overlooking the winter River Usk.",
+    },
+  },
+  {
+    day: 16,
+    category: "photo",
+    era: "Mid-20th Century",
+    title: "Festive Homecomings at Newport Railway Station",
+    location: "Queensway, Newport",
+    summary:
+      "Steam-era and diesel-era platforms packed with travellers lugging twine-tied suitcases home to South Wales for Christmas.",
+    story: [
+      "As a major gateway on the South Wales Main Line, Newport Station has witnessed tens of thousands of tearful, joyous Christmas homecomings.",
+      "In the days before motorway travel, December trains arrived packed with students, servicemen, and relatives returning from London, Bristol, and the Midlands—stepping out into clouds of steam and coal smoke.",
+      "Waiting on the platforms were families scanning the carriage windows, ready to carry heavy suitcases out into the crisp Newport evening.",
+    ],
+    sourceNote: "Newport Cornucopia — Railway Heritage Series",
+    illustration: {
+      motif: "railway",
+      accent: "#d4a853",
+      caption: "Steam rising under the Newport Station canopy in December.",
+    },
+  },
+  {
+    day: 17,
+    category: "advert",
+    era: "1930s–1970s",
+    title: "Iced Christmas Cakes & Local Confectioners",
+    location: "Caerleon Road & Commercial Street",
+    summary:
+      "Sweet-toothed newspaper adverts from Newport's independent bakers promising royal-iced fruit cakes, marzipan logs, and boiled sweets.",
+    story: [
+      "Weeks before December 25, Newport's independent bakeries and sweet shops placed tempting notices in the local papers: 'Book Your Christmas Cake Early—Richly Fruited & Almond-Iced to Order.'",
+      "Window shelves were lined with miniature sugar robins, piped snowflakes, and glass jars of peppermint humbugs and Everton toffee.",
+      "For households without the time or rations to bake a grand cake from scratch, picking up a boxed bakery masterpiece on Christmas Eve was a proud family tradition.",
+    ],
+    sourceNote: "Newport Independent Bakers & Confectioners Archive",
+    illustration: {
+      motif: "bakery",
+      accent: "#c94c4c",
+      caption: "Royal-iced Christmas cake with piped sugar holly.",
+    },
+  },
+  {
+    day: 18,
+    category: "news",
+    era: "1947, 1962–63 & 1981",
+    title: "The Coldest Newport Christmases on Record",
+    location: "Across Newport & Gwent",
+    summary:
+      "South Wales Argus reports of frozen pipes, snowbound valleys buses, and impromptu tobogganing on Newport's steep hillsides.",
+    story: [
+      "While maritime South Wales often sees mild, damp Decembers, Newport has endured unforgettable big freezes—most famously the legendary winters of 1947, 1962–63, and 1981.",
+      "Contemporary Argus headlines reported frozen water mains, delayed milk deliveries, and brave postmen trudging through knee-deep drifts to deliver Christmas cards on time.",
+      "For local schoolchildren, however, snow meant only one thing: borrowing tin trays and wooden sledges to race down the slopes of Belle Vue Park, Ridgeway, and Beechwood.",
+    ],
+    sourceNote: "South Wales Argus Weather & Winter Archives",
+    illustration: {
+      motif: "snow",
+      accent: "#7ea8be",
+      caption: "Heavy December snowfall blanketing Newport's hillsides.",
+    },
+  },
+  {
+    day: 19,
+    category: "photo",
+    era: "Opened 1894",
+    title: "Belle Vue Park in Wintertime",
+    location: "Waterloo Road, Newport",
+    summary:
+      "Snow-dusted paths and the Victorian glass conservatory standing serene in Newport's beloved hillside park.",
+    story: [
+      "Opened in 1894 and designed by Thomas Mawson, Belle Vue Park has been Newport's green sanctuary for more than 130 years. In December, its winding paths and cast-iron bandstand take on a quiet, painterly stillness.",
+      "The Victorian conservatory offered a warm refuge from the biting wind off the Bristol Channel, filled with winter greenery while frost patterns formed on the glass panes.",
+      "On Boxing Day afternoons, families still stroll the avenues to walk off Christmas dinner and admire the winter light across the park.",
+    ],
+    sourceNote: "Newport Cornucopia — Parks & Gardens Collection",
+    illustration: {
+      motif: "park",
+      accent: "#6b9e78",
+      caption: "Belle Vue Park's Victorian conservatory in winter frost.",
+    },
+  },
+  {
+    day: 20,
+    category: "advert",
+    era: "1930s–1970s",
+    title: "Christmas Pantomime & Cinema Listings",
+    location: "Newport Theatres & Picture Palaces",
+    summary:
+      "Bold theatrical adverts inviting Newport audiences to 'Laugh Away the Winter Blues' at festive pantomimes and Boxing Day matinees.",
+    story: [
+      "No Newport Christmas was complete without a trip to the theatre or picture palace. December newspaper entertainment pages burst with ornate typography announcing Cinderella, Aladdin, and Jack and the Beanstalk.",
+      "From historic stages to the grand Art Deco foyers of Newport's cinemas, matinee queues snaked down the pavement as families treated themselves to a festive afternoon out.",
+      "Adverts proudly boasted 'Lavish Costumes, Comedians of Renown, and Matinees Daily at 2.30pm'—promising magic for both children and grandparents.",
+    ],
+    sourceNote: "Newport Theatre & Cinema Playbill Archive",
+    illustration: {
+      motif: "theatre",
+      accent: "#b56576",
+      caption: "Vintage pantomime & matinee playbill notice.",
+    },
+  },
+  {
+    day: 21,
+    category: "news",
+    era: "20th Century",
+    title: "Maindee & Pill High Street Festivities",
+    location: "Chepstow Road & Commercial Road",
+    summary:
+      "How Newport's vibrant neighbourhood high streets—Maindee and Pillgwenlly—dressed their own shop windows for local families.",
+    story: [
+      "While the town centre drew big weekend crowds, Newport's neighbourhood shopping districts had a festive heartbeat all their own. Along Chepstow Road in Maindee and Commercial Road in Pill, shopkeepers knew almost every customer by name.",
+      "Local butchers, haberdashers, and grocers decorated their own facades with paper garlands and painted holly berries on the glass.",
+      "News reports from the mid-20th century often praised the neighbourly spirit of these local streets—where credit books were settled amicably before Christmas and extra parcels were quietly tucked into baskets for families in need.",
+    ],
+    sourceNote: "Newport Neighbourhood Heritage Stories",
+    illustration: {
+      motif: "highstreet",
+      accent: "#d4a853",
+      caption: "Neighbourhood shopfronts lit along Chepstow Road.",
+    },
+  },
+  {
+    day: 22,
+    category: "photo",
+    era: "Early–Mid 20th Century",
+    title: "Newport Docks in Winter Mist",
+    location: "Alexandra Docks, Newport",
+    summary:
+      "Cargo vessels and dockside cranes shrouded in December mist as crews prepared to spend Christmas in port.",
+    story: [
+      "Throughout the 19th and 20th centuries, ships from every corner of the globe moored in Newport's Alexandra Docks. For merchant seamen whose voyages kept them away from home on December 25, Newport became their temporary Christmas port.",
+      "Foghorns echoed across the estuary on misty winter nights while cranes rested beside stacked timber and coal tips.",
+      "Local seamen's missions and dockland charities worked tirelessly every December to ensure visiting crews received warm meals, woollen scarves, and a genuine Welsh welcome.",
+    ],
+    sourceNote: "Newport Cornucopia — Maritime & Docks Archive",
+    illustration: {
+      motif: "docks",
+      accent: "#7ea8be",
+      caption: "Moored vessels and cranes in winter mist at Alexandra Docks.",
+    },
+  },
+  {
+    day: 23,
+    category: "advert",
+    era: "Mid-20th Century",
+    title: "Teasers for the Great January & Boxing Day Sales",
+    location: "Commercial Street, Newport",
+    summary:
+      "Historic 'After-Christmas Clearance' notices promising dramatic reductions on winter coats, linens, and left-over festive stock.",
+    story: [
+      "Even before the turkey was carved, Newport's sharp-eyed retailers were already planting seeds for the post-Christmas rush. Late-December newspaper columns carried crisp teasers for 'Our Unrivalled Winter Clearance.'",
+      "Householders saved Christmas gift money and postal orders to snap up marked-down blankets, tableware, and winter footwear once the doors reopened after the holiday.",
+      "Some of the queues outside Newport's department stores in the 1950s and 60s began before dawn in the biting cold.",
+    ],
+    sourceNote: "Newport Retail & Newspaper Archive",
+    illustration: {
+      motif: "clearance",
+      accent: "#a44a3f",
+      caption: "Vintage 'Great Winter Clearance' newspaper notice.",
+    },
+  },
+  {
+    day: 24,
+    category: "news",
+    era: "Timeless Newport Tradition",
+    title: "Christmas Eve Midnight Bells Across Newport",
+    location: "From Caerleon Road to the River Usk",
+    summary:
+      "A quiet, atmospheric look at Newport on Christmas Eve as the last buses depart and midnight bells ring out across the city.",
+    story: [
+      "By eleven o'clock on Christmas Eve, the bustle of Commercial Street and Newport Market has faded into silence. Paper scraps swirl gently past darkened shop windows, and the last red buses head out toward Malpas, Bettws, and Ringland.",
+      "Inside terraced houses from Caerleon Road to Pill, stockings are hung, mince pies are set beside the hearth, and families gather in warm living rooms.",
+      "At the stroke of midnight, the bells of St Woolos Cathedral and parish churches across the city ring out over the River Usk—welcoming Christmas Day to Newport once again.",
+    ],
+    sourceNote: "Newport Cornucopia — Christmas Eve Finale",
+    illustration: {
+      motif: "bells",
+      accent: "#d4a853",
+      caption: "Midnight bells ringing out over a quiet winter Newport.",
+    },
+  },
+];
+
+export function getAdventDay(day: number): AdventDayContent | undefined {
+  return ADVENT_DAYS.find((entry) => entry.day === day);
+}
