@@ -278,6 +278,33 @@ export function AdventCalendar({ initialState, windows }: AdventCalendarProps) {
                 onSelect={handleSelectWindow}
               />
             ))}
+
+            {/* Stylised Victorian Christmas Greeting filling the space after Door 24 */}
+            <aside
+              aria-label="Victorian Christmas Greeting"
+              className="relative col-span-2 flex h-48 flex-col items-center justify-center overflow-hidden rounded-[4px] border border-[#d4a853]/55 bg-gradient-to-b from-[#2b1417] via-[#1c0e10] to-[#12090b] p-5 text-center shadow-[0_14px_30px_rgba(0,0,0,0.45)] sm:col-span-3 sm:h-52 md:col-span-4 lg:col-span-2"
+            >
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-1.5 rounded-[2px] border border-[#d4a853]/35"
+              />
+              <HollyCorner className="left-2 top-2 !h-7 !w-7" />
+              <HollyCorner className="right-2 top-2 !h-7 !w-7 -scale-x-100" />
+
+              <p className="relative text-[10px] font-semibold uppercase tracking-[0.22em] text-[#d4a853]">
+                ✦ Nadolig Llawen ✦
+              </p>
+              <p className="font-display relative mt-1.5 text-lg font-bold leading-snug text-[#f6efe2] sm:text-xl">
+                A Merry Christmas
+                <span className="block text-sm font-normal italic text-[#e5c27b]">
+                  &amp; A Happy New Year
+                </span>
+              </p>
+              <p className="relative mt-2 max-w-[16rem] text-[11px] leading-relaxed text-[#d9c9b4]">
+                To all friends &amp; readers of Newport Cornucopia, from
+                Victorian streets to your hearth.
+              </p>
+            </aside>
           </div>
         </section>
 
