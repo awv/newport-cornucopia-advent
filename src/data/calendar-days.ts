@@ -303,22 +303,25 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   },
   {
     day: 13,
-    category: "photo",
-    era: "1960s–1990s",
-    title: "John Frost Square & The Civic Christmas Tree",
-    location: "John Frost Square, Newport",
+    category: "advert",
+    era: "December 1897",
+    title: "Gifts from Baby to Grandparents at Reynolds's Bazaar",
+    location: "Newport",
     summary:
-      "Generations of Newport families posing beside the towering civic Christmas tree at the heart of the modernised town centre.",
+      "Reynolds and Company Limited's Grand Christmas Bazaar advertised gifts for all ages, from toys and indoor games to leather goods, perfumes, and silk needlework.",
     story: [
-      "Opened in the late 1960s as part of Newport's post-war redevelopment, John Frost Square quickly became the new focal point for the town's official Christmas tree and lights switch-on.",
-      "Every November and December, a towering Norway spruce rose above the square, draped in hundreds of coloured bulbs that reflected in the surrounding shop windows.",
-      "Countless family photo albums across Newport hold snapshots taken beside the railings of that tree—bundled-up toddlers, proud grandparents, and shopping bags piled at their feet.",
+      'Advertising its Grand Christmas Bazaar in December 1897, Reynolds and Company Limited promised "Useful Presents in Endless Variety for Everybody, from Baby to the Grand-parents". Younger shoppers and families could choose from Christmas cards, toy books, indoor games, "Toys of Every Description," and dressed and undressed dolls, alongside practical everyday items such as purses, albums, leather bags, writing cases, photograph frames, satin-lined work baskets, and needle cases.',
+      'In the Lace and Fancy Department, festive gifts ranged from gilt or oxidised Russian belts, brooches, chains and charms, and hand-painted feather or gauze fans to ostrich and coque feather boas and ruffles for evening wear, fitted leather and plush companions, fitted dressing cases, leather razor cases, military brushes, scent sprays, perfumes, and plush scent cases with cut-glass bottles. The Art Needlework section offered cushions in new colourings, cosies, handkerchief sachets, tidies, silk-embroidered table centres, antimacassars, cushion squares, and items in "exquisite Art Shades".',
     ],
-    sourceNote: "Newport Cornucopia — Civic Square Memories",
+    sourceNote: "South Wales Argus, 8th December, 1897",
+    sourceUrl: "https://www.newspapers.com/image/1143495263/",
     illustration: {
-      motif: "tree",
-      accent: "#6b9e78",
-      caption: "The civic Christmas tree shining in John Frost Square.",
+      motif: "department-store",
+      accent: "#b56576",
+      caption:
+        "Shoppers browse shelves and counters packed with Christmas toys, leather goods, perfumes, and embroidered gifts at Reynolds and Company Limited's bazaar in December 1897.",
+      // Save your landscape image as public/images/days/day-13.jpg and uncomment:
+      // imageUrl: "/images/days/day-13.jpg",
     },
   },
   {
