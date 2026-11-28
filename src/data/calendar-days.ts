@@ -350,21 +350,25 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   {
     day: 15,
     category: "news",
-    era: "19th Century",
-    title: "A Victorian Winter Beside Newport Castle",
-    location: "Castle Green & River Usk",
+    era: "December 1895",
+    title: "Festive Shopping Across Newport's Christmas Stores",
+    location:
+      "Tredegar Place, Station Street, High Street, Commercial Street & Maindee, Newport",
     summary:
-      "How the medieval riverfront ruins looked during 19th-century winters as steam packets, coal wharves, and festive travellers passed by.",
+      '"The Wanderer" tours Newport shops in December 1895, highlighting everything from musical instruments and guinea hampers to perfumes, cameras, cigars, and toys.',
     story: [
-      "Standing sentinel beside the town bridge since the 14th century, Newport Castle's weathered stone towers watched the town transform from a quiet medieval port into a booming Victorian industrial hub.",
-      "December accounts from the 1800s paint a vivid contrast: the ancient castle walls dusted with frost on one side, and the clatter of railway wagons, coal wharves, and bustling riverfront inns on the other.",
-      "Even as factories and foundries worked hard through winter, church bells from across the Usk rang out over the castle ruins to mark Christmas Day.",
+      'Writing in December 1895 under the pen name "The Wanderer," a reporter toured Newport\'s seasonal shops to see what was on offer for Christmas buyers. At the Victoria Music Warehouse in Tredegar Place, Mr. J. Davies stocked pianos by Collard and Collards, Brinsmeads, and Bords, alongside banjos, flutes, violins, Jew\'s harps, mandolines, tin whistles, auto-harps, bones, sheet music, and "Ariel" hand-organs with tunes from a penny upwards, while nearby in Station Street Messrs. Phillips and Son offered spirits, choice wines, cigars, brewing goods, and their popular guinea Christmas hamper.',
+      'Further through town, shoppers could find Christmas pudding fruit, biscuits, cakes, sweets, bon-bons, "Cordey\'s Annual," books, dolls, mechanical toys, and games at Mr. Cordey\'s Monmouthshire Supply Stores ("Cordey\'s") on High Street. At Central Drug Stores (33 Commercial Street), Messrs. Garrett and Atkins displayed rose, violet, heliotrope, and Indian perfumes, cut-glass smelling-salt bottles, fancy puff-boxes, brushes, Balsam of Benzoin, mineral waters, and photographic hand or stand cameras, while jeweller Mr. Lerwill on High Street offered silver and electro-plate gifts from five shillings to £50, and Mr. W. E. Robertson\'s Maindee shops on Church Road and Chepstow Road stocked pipes, cigar and cigarette holders and cases, tobaccos, and "Supremacy" cigars.',
     ],
-    sourceNote: "19th-Century Newport Riverfront Chronicles",
+    sourceNote: "South Wales Argus, 17th December, 1895",
+    sourceUrl: "https://www.newspapers.com/image/1147736579",
     illustration: {
-      motif: "castle",
-      accent: "#7ea8be",
-      caption: "Newport Castle towers overlooking the winter River Usk.",
+      motif: "highstreet",
+      accent: "#d4a853",
+      caption:
+        "Shoppers browse festive counters lined with musical instruments, hampers, perfumes, toys, and cigars across Newport in December 1895.",
+      // Save your landscape image as public/images/days/day-15.jpg and uncomment:
+      // imageUrl: "/images/days/day-15.jpg",
     },
   },
   {
