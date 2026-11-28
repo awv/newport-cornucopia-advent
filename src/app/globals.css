@@ -19,11 +19,18 @@
 
 body {
   font-family: var(--font-sans), system-ui, sans-serif;
-  background:
-    radial-gradient(circle at 20% 0%, rgba(212, 168, 83, 0.12), transparent 45%),
-    radial-gradient(circle at 80% 10%, rgba(158, 42, 43, 0.14), transparent 40%),
-    linear-gradient(180deg, #0b1715 0%, #0f201d 55%, #091311 100%);
+  background-color: #081210;
   color: var(--parchment);
+}
+
+.victorian-backdrop {
+  background-color: #081210;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(212, 168, 83, 0.14), transparent 55%),
+    radial-gradient(circle at 15% 25%, rgba(158, 42, 43, 0.14), transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(212, 168, 83, 0.09), transparent 50%),
+    url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d4a853' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M32 4l6 10-6 10-6-10zM32 40l6 10-6 10-6-10zM4 32l10-6 10 6-10 6zM40 32l10-6 10 6-10 6z'/%3E%3Ccircle cx='32' cy='32' r='5'/%3E%3Ccircle cx='0' cy='0' r='4'/%3E%3Ccircle cx='64' cy='0' r='4'/%3E%3Ccircle cx='0' cy='64' r='4'/%3E%3Ccircle cx='64' cy='64' r='4'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(180deg, #091412 0%, #0e1e1b 50%, #07100e 100%);
 }
 
 .font-display {

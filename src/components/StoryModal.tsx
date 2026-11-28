@@ -14,9 +14,9 @@ interface StoryModalProps {
 }
 
 const CATEGORY_LABELS: Record<DayCategory, string> = {
-  news: "Christmas News Story",
-  advert: "Vintage Local Advert",
-  photo: "Historic Newport Photo",
+  news: "Monmouthshire Dispatch",
+  advert: "Vintage Advertisement",
+  photo: "Historic Newport Plate",
 };
 
 let supportsDisplayTransition: boolean | undefined;
@@ -166,7 +166,7 @@ export function StoryModal({
       className="story-dialog w-full"
       {...({ closedby: "any" } as Record<string, string>)}
     >
-      <div className="relative flex max-h-[88dvh] flex-col overflow-hidden rounded-2xl border-2 border-[#d4a853]/70 bg-[#f6efe2] text-[#1e1a16] shadow-[0_30px_70px_rgba(0,0,0,0.65)]">
+      <div className="relative flex max-h-[88dvh] flex-col overflow-hidden rounded-md border-2 border-[#d4a853]/80 bg-[#f6efe2] text-[#1e1a16] shadow-[0_30px_70px_rgba(0,0,0,0.7)]">
         {/* Top bar */}
         <div className="flex items-center justify-between gap-3 border-b border-[#dccbb0] bg-[#efe3cd] px-5 py-3.5 sm:px-7">
           <div className="flex flex-wrap items-center gap-2">
@@ -247,7 +247,16 @@ export function StoryModal({
 
               <div className="space-y-3.5 text-[15px] leading-relaxed text-[#2f271f] sm:text-base">
                 {dayContent.story.map((paragraph, index) => (
-                  <p key={index}>{paragraph}</p>
+                  <p
+                    key={index}
+                    className={
+                      index === 0
+                        ? "first-letter:font-display first-letter:float-left first-letter:mr-2.5 first-letter:mt-0.5 first-letter:text-4xl first-letter:font-bold first-letter:leading-none first-letter:text-[#8c2728]"
+                        : undefined
+                    }
+                  >
+                    {paragraph}
+                  </p>
                 ))}
               </div>
 

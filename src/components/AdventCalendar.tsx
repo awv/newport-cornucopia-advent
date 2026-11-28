@@ -194,73 +194,58 @@ export function AdventCalendar({ initialState, windows }: AdventCalendarProps) {
 
   return (
     <div className="relative min-h-screen overflow-x-hidden">
+      {/* Seamless fixed Victorian damask & candlelight backdrop */}
+      <div aria-hidden="true" className="victorian-backdrop fixed inset-0 -z-10" />
       <Snowfall paused={snowPaused} />
 
       <main className="relative z-10 mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
-        {/* Festive Almanac Header */}
-        <header className="mb-8 rounded-2xl border border-[#d4a853]/35 bg-[#10211d]/85 p-6 shadow-[0_20px_50px_rgba(0,0,0,0.45)] backdrop-blur-md sm:p-8">
-          <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#d4a853]">
-                Newport, South Wales • Festive Almanac
-              </p>
-              <h1 className="font-display mt-2 text-3xl font-bold tracking-tight text-[#f6efe2] sm:text-5xl">
-                Newport Cornucopia Advent
-              </h1>
-              <p className="mt-2.5 max-w-2xl text-sm leading-relaxed text-[#c6d3ce] sm:text-base">
-                Return each day from December 1 to 24 to unseal a new window of
-                Newport&apos;s Christmas past—historic photographs, vintage local
-                adverts, and festive stories from across the city.
-              </p>
+        {/* Victorian Broadsheet Masthead */}
+        <header className="relative mb-9 rounded-[4px] border-2 border-[#d4a853]/55 bg-gradient-to-b from-[#172823]/95 via-[#101f1b]/95 to-[#0c1714]/95 px-6 py-7 shadow-[0_24px_60px_rgba(0,0,0,0.6)] sm:px-10 sm:py-9">
+          {/* Inner double-rule gilt border */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-2 rounded-[2px] border border-[#d4a853]/30"
+          />
+
+          {/* Victorian holly corner sprigs */}
+          <HollyCorner className="left-3.5 top-3.5" />
+          <HollyCorner className="right-3.5 top-3.5 -scale-x-100" />
+
+          <div className="relative mx-auto max-w-3xl text-center">
+            <div className="flex items-center justify-center gap-3 text-[#d4a853]/80" aria-hidden="true">
+              <span className="h-px w-12 bg-[#d4a853]/45 sm:w-20" />
+              <span className="text-sm">✦</span>
+              <span className="h-px w-12 bg-[#d4a853]/45 sm:w-20" />
             </div>
 
-            <div className="flex flex-wrap items-center gap-3">
-              <div className="rounded-xl border border-[#d4a853]/30 bg-[#0b1715]/80 px-4 py-2.5 text-right">
-                <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-[#9ab0a9]">
-                  {initialState.londonDateLabel}
-                </p>
-                {initialState.nextUnlockDay !== null && countdownText ? (
-                  <p className="mt-0.5 text-sm font-semibold text-[#f0cc7a]">
-                    Window {initialState.nextUnlockDay} unlocks in {countdownText}
-                  </p>
-                ) : (
-                  <p className="mt-0.5 text-sm font-semibold text-[#f0cc7a]">
-                    All 24 Christmas windows unlocked
-                  </p>
-                )}
-              </div>
+            <h1 className="font-display mt-3 text-4xl font-bold tracking-wide text-[#f6efe2] drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)] sm:text-5xl">
+              Newport Cornucopia
+            </h1>
+            <p className="font-display mt-1 text-base italic tracking-wide text-[#e5c27b] sm:text-lg">
+              A Christmas Almanack of Historic Newport
+            </p>
+
+            <p className="mx-auto mt-3.5 max-w-xl text-sm leading-relaxed text-[#cfd9d5] sm:text-[15px]">
+              Unseal a window each day of Advent to step back into Newport&apos;s
+              Victorian and 20th-century Christmases—from newspaper dispatches
+              and festive adverts to winter scenes across the town.
+            </p>
+
+            <div className="mt-5 flex flex-wrap items-center justify-center gap-3 border-t border-[#d4a853]/25 pt-4 text-xs">
+              <span className="rounded-[3px] border border-[#d4a853]/35 bg-[#0a1513]/80 px-3 py-1.5 font-medium text-[#e7c784]">
+                {initialState.londonDateLabel}
+                {initialState.nextUnlockDay !== null && countdownText
+                  ? ` • Window ${initialState.nextUnlockDay} in ${countdownText}`
+                  : " • All 24 Windows Unsealed"}
+              </span>
 
               <button
                 type="button"
                 onClick={() => setSnowPaused((p) => !p)}
-                className="rounded-xl border border-[#2f4f47] bg-[#142924] px-3.5 py-2.5 text-xs font-semibold text-[#dce6e2] transition-colors hover:border-[#d4a853]/50 hover:bg-[#1a342e] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f0cc7a]"
+                className="rounded-[3px] border border-[#d4a853]/35 bg-[#162b25] px-3 py-1.5 font-semibold text-[#f0e6d2] transition-colors hover:border-[#d4a853]/70 hover:bg-[#1e3830] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f0cc7a]"
               >
                 {snowPaused ? "Play Snow" : "Pause Snow"}
               </button>
-            </div>
-          </div>
-
-          {/* Progress & Legend */}
-          <div className="mt-6 flex flex-col gap-3 border-t border-[#244039] pt-4 sm:flex-row sm:items-center sm:justify-between">
-            <div className="flex items-center gap-3">
-              <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[#d4a853]">
-                Unlocked: {initialState.unlockedUpToDay} / 24
-              </span>
-              <span className="text-xs text-[#8fa59e]">•</span>
-              <span className="text-xs text-[#c6d3ce]">
-                Opened by you: {openedDays.length}
-              </span>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-4 text-xs text-[#b7c7c2]">
-              <span className="inline-flex items-center gap-1.5">
-                <span className="h-2 w-2 rounded-full bg-[#f0cc7a]" />
-                Available to open
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <span className="h-2 w-2 rounded-full bg-[#9e2a2b]" />
-                Sealed until midnight UK
-              </span>
             </div>
           </div>
         </header>
@@ -310,5 +295,27 @@ export function AdventCalendar({ initialState, windows }: AdventCalendarProps) {
         onNavigateDay={(targetDay) => void fetchAndOpenDay(targetDay)}
       />
     </div>
+  );
+}
+
+function HollyCorner({ className = "" }: { className?: string }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 48 48"
+      className={`pointer-events-none absolute h-8 w-8 sm:h-10 sm:w-10 ${className}`}
+      fill="none"
+    >
+      <path
+        d="M6 16c6-2 10-6 12-12 2 6 6 8 11 8-4 4-4 8-2 12-5-2-9 0-12 4-1-5-4-9-9-12Z"
+        fill="#2d5a43"
+        stroke="#d4a853"
+        strokeWidth="1"
+        strokeOpacity="0.6"
+      />
+      <circle cx="17" cy="17" r="2.6" fill="#9e2a2b" />
+      <circle cx="22" cy="14" r="2.2" fill="#b83335" />
+      <circle cx="15" cy="22" r="2.2" fill="#9e2a2b" />
+    </svg>
   );
 }

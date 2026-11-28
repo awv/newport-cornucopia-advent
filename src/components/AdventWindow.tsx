@@ -51,10 +51,10 @@ export function AdventWindow({
               }`
             : `December ${day}: Sealed until December ${day}`
         }
-        className={`group relative block h-48 w-full overflow-hidden rounded-xl border text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f0cc7a] sm:h-52 ${
+        className={`group relative block h-48 w-full overflow-hidden rounded-[4px] border text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f0cc7a] sm:h-52 ${
           unlocked
-            ? "cursor-pointer border-[#d4a853]/60 bg-[#f6efe2] shadow-[0_14px_30px_rgba(0,0,0,0.4)]"
-            : "cursor-not-allowed border-[#2a4740] bg-[#0e1e1b] shadow-[0_10px_22px_rgba(0,0,0,0.35)]"
+            ? "cursor-pointer border-[#d4a853]/70 bg-[#f6efe2] shadow-[0_14px_30px_rgba(0,0,0,0.5)]"
+            : "cursor-not-allowed border-[#2b423c] bg-[#0c1916] shadow-[0_10px_22px_rgba(0,0,0,0.4)]"
         }`}
       >
         {/* Inner Reveal Frame (visible behind the hinged door) */}
@@ -95,40 +95,42 @@ export function AdventWindow({
           </div>
         )}
 
-        {/* 3D Hinged Door */}
+        {/* 3D Hinged Victorian Shutter */}
         <div
           data-open={isOpening ? "true" : "false"}
           data-ajar={unlocked && isOpened && !isOpening ? "true" : "false"}
-          className={`advent-door absolute inset-0 flex flex-col justify-between rounded-xl p-4 ${
+          className={`advent-door absolute inset-0 flex flex-col justify-between rounded-[4px] p-4 ${
             unlocked
               ? isToday
-                ? "border-2 border-[#f0cc7a] bg-gradient-to-br from-[#23453d] via-[#18322c] to-[#11241f] shadow-[inset_0_0_24px_rgba(240,204,122,0.18)]"
-                : "border border-[#d4a853]/65 bg-gradient-to-br from-[#1d3b34] via-[#152c26] to-[#0f211c]"
-              : "border border-[#27423b] bg-gradient-to-br from-[#122420] via-[#0e1c19] to-[#0a1512]"
+                ? "border-2 border-[#f0cc7a] bg-gradient-to-b from-[#2c1518] via-[#1f1012] to-[#150b0d] shadow-[inset_0_0_28px_rgba(240,204,122,0.2)]"
+                : "border border-[#d4a853]/65 bg-gradient-to-b from-[#1a332d] via-[#132621] to-[#0d1b18]"
+              : "border border-[#274039] bg-gradient-to-b from-[#11221e] via-[#0d1a17] to-[#091311]"
           }`}
         >
-          {/* Decorative inner brass border */}
+          {/* Decorative inner gilt double-rule border */}
           <div
             aria-hidden="true"
-            className={`pointer-events-none absolute inset-2 rounded-lg border ${
-              unlocked ? "border-[#d4a853]/35" : "border-[#2e4d45]/50"
+            className={`pointer-events-none absolute inset-1.5 rounded-[2px] border ${
+              unlocked ? "border-[#d4a853]/40" : "border-[#2b4840]/50"
             }`}
           />
 
           <div className="relative flex items-center justify-between">
             <span
-              className={`text-[10px] font-semibold uppercase tracking-[0.22em] ${
+              className={`text-[10px] font-semibold uppercase tracking-[0.2em] ${
                 unlocked ? "text-[#e5c27b]" : "text-[#6f8a83]"
               }`}
             >
-              {isToday ? "Today's Window" : unlocked ? "Unlocked" : "December"}
+              {isToday ? "Today" : "Dec"}
             </span>
 
             {unlocked ? (
-              <span className="inline-flex h-2.5 w-2.5 rounded-full bg-[#f0cc7a] shadow-[0_0_10px_#f0cc7a]" />
+              <span className="text-xs text-[#f0cc7a]" aria-hidden="true">
+                ✦
+              </span>
             ) : (
               <span
-                className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#9e2a2b]/85 text-[#f6efe2] shadow-sm"
+                className="inline-flex h-6 w-6 items-center justify-center rounded-full border border-[#d4a853]/40 bg-[#8c2123] text-[#f6efe2] shadow-sm"
                 aria-hidden="true"
               >
                 <svg viewBox="0 0 20 20" className="h-3.5 w-3.5" fill="currentColor">
@@ -144,10 +146,10 @@ export function AdventWindow({
 
           <div className="relative my-auto flex flex-col items-center justify-center">
             <span
-              className={`font-display text-4xl font-bold tracking-tight sm:text-5xl ${
+              className={`font-display flex h-16 w-16 items-center justify-center rounded-full border text-3xl font-bold tracking-tight sm:h-18 sm:w-18 sm:text-4xl ${
                 unlocked
-                  ? "text-[#f6efe2] drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)]"
-                  : "text-[#7a948c]"
+                  ? "border-[#d4a853]/50 bg-[#0b1614]/45 text-[#f6efe2] shadow-[inset_0_0_12px_rgba(212,168,83,0.18)]"
+                  : "border-[#2a453e] bg-[#091311]/50 text-[#7a948c]"
               }`}
             >
               {day}
@@ -156,15 +158,15 @@ export function AdventWindow({
 
           <div className="relative flex items-center justify-between text-[11px]">
             {unlocked ? (
-              <span className="font-medium text-[#e7c784]">
-                {isOpened ? "Opened • View again" : "Tap to unseal"}
+              <span className="font-medium italic text-[#e7c784]">
+                {isOpened ? "Opened" : "Unseal window"}
               </span>
             ) : (
               <span className="text-[#69827b]">Opens Dec {day}</span>
             )}
             <span
               aria-hidden="true"
-              className={`h-2.5 w-2.5 rounded-full border ${
+              className={`h-2 w-2 rotate-45 border ${
                 unlocked
                   ? "border-[#f0cc7a] bg-[#d4a853]"
                   : "border-[#3c5951] bg-[#1e332e]"
