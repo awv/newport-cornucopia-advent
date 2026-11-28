@@ -396,22 +396,25 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   },
   {
     day: 17,
-    category: "advert",
-    era: "1930s–1970s",
-    title: "Iced Christmas Cakes & Local Confectioners",
-    location: "Caerleon Road & Commercial Street",
+    category: "news",
+    era: "December 1893",
+    title: "A Christmas-Box Row and a Broken Leg",
+    location: "Isca Public House, Clarence Place & East Usk Road, Newport",
     summary:
-      "Sweet-toothed newspaper adverts from Newport's independent bakers promising royal-iced fruit cakes, marzipan logs, and boiled sweets.",
+      "A dispute over a Christmas box on Christmas night 1892 escalated into a violent assault that left a fish dealer in the infirmary for six weeks—before he forgave his attacker in court.",
     story: [
-      "Weeks before December 25, Newport's independent bakeries and sweet shops placed tempting notices in the local papers: 'Book Your Christmas Cake Early—Richly Fruited & Almond-Iced to Order.'",
-      "Window shelves were lined with miniature sugar robins, piped snowflakes, and glass jars of peppermint humbugs and Everton toffee.",
-      "For households without the time or rations to bake a grand cake from scratch, picking up a boxed bakery masterpiece on Christmas Eve was a proud family tradition.",
+      'Heard at Newport Borough Police Court in February 1893, the case stemmed from a confrontation on Christmas night 1892 when fish dealer William Rees Fry entered the Isca public house with Mr. Sheppard\'s son and asked fish salesman Charles Stagg, of Clarence Place, for a Christmas box. After Stagg said he had not earned one and later left the pub, Fry waited outside, followed him toward East Usk Road threatening to "make him rotten," and struck him heavily over the eye, leaving him unable to see out of it for some time and hitting Stagg\'s wife, Mary, several times when she intervened. As Stagg tried to get home, Fry allegedly struck him violently in the mouth and kicked his right leg, breaking it and resulting in a stay of six weeks and two days in the Infirmary, while P.S. Widcombe, Charles Lock, and Dr. Kitchin gave evidence and defence solicitor Mr. W. L. Moore called witnesses offering a very different account.',
+      "Despite the severity of the injuries, Stagg told the magistrates he did not wish to press the charge, saying he had suffered enough and did not want to hurt the defendant, while suggesting his leg had been broken by the fall. The Mayor stated that Fry would be fined 40s. or serve a month's imprisonment, remarking that but for Stagg's kindness the Bench would have dealt severely with the case and Fry ought to be very thankful to him.",
     ],
-    sourceNote: "Newport Independent Bakers & Confectioners Archive",
+    sourceNote: "South Wales Argus, 22nd December, 1893",
+    sourceUrl: "https://www.newspapers.com/image/1382822097/",
     illustration: {
-      motif: "bakery",
-      accent: "#c94c4c",
-      caption: "Royal-iced Christmas cake with piped sugar holly.",
+      motif: "highstreet",
+      accent: "#a44a3f",
+      caption:
+        "Magistrates hear evidence at Newport Borough Police Court in February 1893 over a Christmas-night assault that began outside a Newport pub.",
+      // Save your landscape image as public/images/days/day-17.jpg and uncomment:
+      // imageUrl: "/images/days/day-17.jpg",
     },
   },
   {
