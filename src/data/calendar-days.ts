@@ -281,21 +281,24 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   {
     day: 12,
     category: "news",
-    era: "1950s–1980s",
-    title: "Workingmen's Club Children's Christmas Parties",
-    location: "Pill Con Club, Stow Hill & Local Halls",
+    era: "December 1897",
+    title: "Songs, Banjos, and a Christmas Tree at Allt-yr-yn Hospital",
+    location: "Allt-yr-yn Hospital, Newport",
     summary:
-      "Tissue-wrapped selection boxes, a shiny orange, and games at the legendary children's parties hosted by Newport's workingmen's clubs.",
+      "Thirty-one patients at Allt-yr-yn Hospital enjoyed a lively Christmas party featuring a gift-laden tree, a staff-and-visitor orchestra, and novelty acts.",
     story: [
-      "If town-centre shops supplied the spectacle, Newport's workingmen's clubs and social halls supplied the heart of community Christmas.",
-      "At places like the Pill Con Club, Stow Hill Labour Club, and neighbourhood institutes across the town, committees spent months raising funds for the annual children's Christmas party.",
-      "Long trestle tables groaned with jelly, blancmange, and triangular sandwiches, followed by musical chairs and a visit from Father Christmas—who handed every child a selection box wrapped in tissue paper and a traditional Christmas orange.",
+      "In December 1897, thirty-one patients spent Christmas at Allt-yr-yn Hospital, where town council supporters and other friends helped make the holiday bright and welcoming. Two former patients working at Nettlefolds arrived on Christmas Eve with 384 pennies raised among their fellow workmen—one of whom had spent the previous Christmas on the ward and now helped decorate it—while Christmas morning brought Santa Claus, pavilion dinner parties, and prettily decorated wards.",
+      'On Tuesday evening, 28 of the patients—mostly children, some in easy chairs, some two to a bed, and others up and about—gathered around a well-loaded Christmas tree alongside staff and visitors. After the tree was stripped and its treats handed out, the "Allt-yr-yn Orchestral Society," made up of non-professional staff and visitors led by women on the drum, pipes, and concertina, kicked off an entertainment featuring songs, Schottisches, a ventriloquist and facial contortionist, and banjo solos by a performer who held back from blackening his face only in case he was suddenly called away.',
     ],
-    sourceNote: "Newport Community & Club Heritage Memories",
+    sourceNote: "South Wales Argus, 30th December, 1897",
+    sourceUrl: "https://www.newspapers.com/image/1143495337/",
     illustration: {
-      motif: "party",
+      motif: "tree",
       accent: "#a44a3f",
-      caption: "Trestle tables, paper chains, and selection boxes.",
+      caption:
+        "Patients, staff, and visitors gather around a decorated Christmas tree in a ward at Allt-yr-yn Hospital in December 1897.",
+      // Save your landscape image as public/images/days/day-12.jpg and uncomment:
+      // imageUrl: "/images/days/day-12.jpg",
     },
   },
   {
