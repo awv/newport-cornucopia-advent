@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { AdventIllustration, DayCategory } from "@/lib/types";
 
 interface ArchivalIllustrationProps {
@@ -25,10 +26,13 @@ export function ArchivalIllustration({
     return (
       <figure className="relative overflow-hidden rounded-lg border border-[#c9b38c] bg-[#ebe0ca] p-2.5 shadow-inner">
         <div className="relative overflow-hidden rounded border border-[#b49c73] bg-[#e5d6ba]">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          <Image
             src={illustration.imageUrl}
             alt={illustration.caption}
+            width={1600}
+            height={900}
+            sizes="(max-width: 768px) 90vw, 680px"
+            priority
             className="block h-auto max-h-[55dvh] w-full object-contain sepia-[0.14]"
           />
         </div>
