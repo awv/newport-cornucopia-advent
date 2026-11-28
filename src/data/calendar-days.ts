@@ -234,22 +234,25 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   },
   {
     day: 10,
-    category: "photo",
-    era: "Early–Mid 20th Century",
-    title: "Snowy Stow Hill & St Woolos Cathedral",
-    location: "Stow Hill, Newport",
+    category: "news",
+    era: "December 1881",
+    title: "A Victorian Christmas Feast: Puddings, Oysters, and Soup",
+    location: "Newport",
     summary:
-      "Winter snowfall blanketing the steep climb up Stow Hill toward Newport's ancient Norman-and-Saxon cathedral.",
+      "Recipes from the Monmouthshire Merlin show the elaborate preparation behind a Victorian Christmas dinner, from ten-hour plum puddings to oyster-stuffed roast turkey.",
     story: [
-      "Rising sharply above the town centre, Stow Hill has always tested winter boots and horse-drawn carts alike whenever snow settles over Newport.",
-      "At its summit stands St Woolos Cathedral, whose tower has overlooked the Usk estuary for centuries. In December, the churchyard trees and stone walls catch the snow, framing views across the rooftops toward the Bristol Channel.",
-      "Inside, generations of Newport residents have gathered for Nine Lessons and Carols, stepping out afterward into crisp, quiet winter air high above the town.",
+      "Published in December 1881, these festive recipes offer a detailed look at the sheer scale and labour of a Victorian Christmas table. Three plum pudding variations range from a modest five-hour boil to a rich ten-hour pudding calling for sixteen eggs, a glass of brandy, beef suet, raisins, currants, candied peel, and almonds, alongside a thrifty treacle-and-baking-powder version boiled for three hours. Roast turkey was prepared with painstaking care: boned from the back while keeping the breast skin intact, filled with a forcemeat of stale bread, butter/seasoning, and a quart of shell-stripped oysters, sewn up, draped with a slice of fat pork, and served hot with a vinegar-and-oil celery salad.",
+      "Nothing in the kitchen went to waste, as shown by the accompanying soup recipes. Giblet soup began by frying giblets (excluding the tender-defying gizzard) and necks with bacon and onions before boiling and thickening the broth with pounded liver, butter, and flour. Meanwhile, the turkey carcass and cracked bones were simmered for at least four hours with three pounds of soup beef, turnip, carrot, a clove-studded onion, herbs, and spices to make turkey soup, served with rice dried near the fire, boiled briskly, and steamed under a dry towel on the back of the stove.",
     ],
-    sourceNote: "Newport Cornucopia — Stow Hill Winter Views",
+    sourceNote: "Monmouthshire Merlin, 20th December, 1881",
+    sourceUrl: "https://newspapers.library.wales/view/3440962/3440968/80/",
     illustration: {
-      motif: "cathedral",
-      accent: "#7ea8be",
-      caption: "St Woolos Cathedral tower rising above snowy Stow Hill.",
+      motif: "bakery",
+      accent: "#d4a853",
+      caption:
+        "Cooks prepare a Victorian Christmas feast in a festive kitchen, working with oysters, poultry, and mixing bowls under evergreen garlands.",
+      // Save your landscape image as public/images/days/day-10.jpg and uncomment:
+      // imageUrl: "/images/days/day-10.jpg",
     },
   },
   {
