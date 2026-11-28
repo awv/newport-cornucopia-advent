@@ -257,22 +257,25 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   },
   {
     day: 11,
-    category: "advert",
-    era: "1950s–1960s",
-    title: "A Modern Christmas: Radios, Record Players & Appliances",
-    location: "Bridge Street & Commercial Road",
+    category: "news",
+    era: "January 1870",
+    title: "Gas Jets and Prize Meat at the Christmas Show",
+    location: "Commercial Street, Crane Street & Market Street, Newport",
     summary:
-      "Post-war Newport electrical dealers promising 'a brighter, musical Christmas' with radiograms, transistor sets, and easy weekly terms.",
+      "Held on the night of 23 December 1869, Newport's Christmas Meat Show lit up Commercial Street with gas-jet displays, decorated carcasses, and livestock from across Monmouthshire and beyond.",
     story: [
-      "By the late 1950s, post-war austerity was giving way to a wave of shiny consumer technology—and Newport's electrical shops filled the December newspapers with bold, optimistic artwork.",
-      "Dealers along Bridge Street and Commercial Street advertised Bakelite radios, portable record players for teenagers' bedrooms, and gleaming electric kettles 'for Mother's Christmas Morning.'",
-      "Many adverts highlighted 'No Deposit, Easy Weekly Terms,' allowing working families to bring home a radiogram in time for the Queen's Christmas broadcast.",
+      "Held on the night of 23 December 1869, Newport's Christmas Meat Show drew crowds with ornamental displays and glowing gas-jet illuminations along Commercial Street. Mr. Pullen featured a large gas star alongside heifers, a fat cow, Leicester and Welsh wether sheep, and two rabbits from Pontnewynydd, while Mr. John Richards lit his own name in gas and dressed his shop with pendants and crowns. His stock ranged from a shorthorn heifer from Herefordshire and cattle from Llanover and Kemeys to Welsh wethers from the flocks of Lady Llanover and Mr. Fothergill.",
+      'Further along the route, Mr. David Lewis showed an ox, heifers, a calf, Welsh and Downs sheep, and porkers, while Mr. Lloyd illuminated a pig and his initials in gas under a "Success to trade" motto, offering heifers, wethers, porkers, and bacons. In Crane Street, Mr. Ritchings displayed porkers and Mr. John Littlehales showed dressed porkers, while Mr. Lawrence brought a Newport Cattle Show-commended shorthorn heifer alongside other cattle and sheep, Mr. Thomas Lewis made a show without sending particulars, and Mr. William Morgan in Market Street offered Hereford heifers, a fat cow, and wethers.',
     ],
-    sourceNote: "1950s South Wales Electrical Trade Adverts",
+    sourceNote: "Monmouthshire Merlin, 1st January, 1870",
+    sourceUrl: "https://newspapers.library.wales/view/3438779/3438782/12/",
     illustration: {
-      motif: "radio",
+      motif: "lights",
       accent: "#d4a853",
-      caption: "Post-war radiogram & transistor gift advertisement.",
+      caption:
+        "Gas-lit shopfronts and decorated meat displays line Newport's streets during the Christmas Meat Show on the night of 23 December 1869.",
+      // Save your landscape image as public/images/days/day-11.jpg and uncomment:
+      // imageUrl: "/images/days/day-11.jpg",
     },
   },
   {
