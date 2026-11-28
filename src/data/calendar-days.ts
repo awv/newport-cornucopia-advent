@@ -373,22 +373,25 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   },
   {
     day: 16,
-    category: "photo",
-    era: "Mid-20th Century",
-    title: "Festive Homecomings at Newport Railway Station",
-    location: "Queensway, Newport",
+    category: "advert",
+    era: "December 1898",
+    title: "Cordey's Christmas Stores: Fruit, Bon-Bons, Toys, and Gifts",
+    location: "High Street & Cambrian Road, Newport",
     summary:
-      "Steam-era and diesel-era platforms packed with travellers lugging twine-tied suitcases home to South Wales for Christmas.",
+      "Cordey's Stores advertised a packed festive catalogue in December 1898, covering pudding fruits, cakes, biscuits, sweets, Christmas cards, toys, games, and fancy gifts.",
     story: [
-      "As a major gateway on the South Wales Main Line, Newport Station has witnessed tens of thousands of tearful, joyous Christmas homecomings.",
-      "In the days before motorway travel, December trains arrived packed with students, servicemen, and relatives returning from London, Bristol, and the Midlands—stepping out into clouds of steam and coal smoke.",
-      "Waiting on the platforms were families scanning the carriage windows, ready to carry heavy suitcases out into the crisp Newport evening.",
+      'Advertising its High Street and Cambrian Road branches in December 1898, Cordey\'s Stores listed a huge range of festive provisions, including Vostizza, Gulf, and other currants; Valencia raisins; sultanas; candied lemon, orange, and citron peel; mincemeat; muscatels; figs; Normandy pippins; dried apricots; apple rings; dates; apples, oranges, grapes, lemons, and nuts; French plums; crystallised angelica, apricots, cherries, figs, greengages, pears, and raspberries; Jordan, Valencia, and Sicilian almonds; special Christmas biscuits (including "Christone," "Universal," "Talisman," "Gaiety," and "Venetian Wafers"); Christmas cakes (including "Jewel Loaf," "Mayfair," "Balmoral," "Empress," and "Bedlington"); sweets, chocolates, and bon-bons (including Tom Smith\'s); sugar candy, red floral drops, and preserved and sugared ginger; pudding basins; and raisin seeders.',
+      'For gifts and children\'s stockings, Cordey\'s offered Christmas cards by Raphael Tuck & Sons and private greeting cards, envelopes, Christmas stockings, toys, sweets, and crackers, plus mechanical, wood, steam, hot air, and walking toys, crying, speaking, black-hair, and Ankara-hair dolls, shilling and sixpenny games (such as "Gymnastic Bubbles," "Don Quacks," "Castle Land," "Loco and Nana," "Funny Families," and "Bag-o-Man"), draughts boards and men, a "Kinematograph complete," scrap books and scraps in packets, fitted plush ladies\' work cases, four-fold Japanese draught screens and Japanese lanterns, leather goods, writing cases, desks, jewel cases, work boxes, purses, cigar and cigarette cases, card cases, photo frames, toilet brushes in cases, footballs, perfumes in fancy cases, and nickel, silver, key-less, and oxidised watches.',
     ],
-    sourceNote: "Newport Cornucopia — Railway Heritage Series",
+    sourceNote: "South Wales Argus, 15th December, 1898",
+    sourceUrl: "https://www.newspapers.com/image/1145600022/",
     illustration: {
-      motif: "railway",
-      accent: "#d4a853",
-      caption: "Steam rising under the Newport Station canopy in December.",
+      motif: "hamper",
+      accent: "#c94c4c",
+      caption:
+        "Festive shelves and counters at Cordey's Stores display Christmas fruits, bon-bons, cards, toys, games, and giftware in December 1898.",
+      // Save your landscape image as public/images/days/day-16.jpg and uncomment:
+      // imageUrl: "/images/days/day-16.jpg",
     },
   },
   {
