@@ -326,22 +326,25 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   },
   {
     day: 14,
-    category: "advert",
-    era: "1920s–1950s",
-    title: "Newport Tailors, Drapers & Winter Overcoats",
-    location: "High Street & Westgate",
+    category: "news",
+    era: "December 1892",
+    title: "A Christmas Tree and Wax-Work Show at the Infirmary",
+    location: "Newport Infirmary, Newport",
     summary:
-      "Crisp line-drawn adverts for heavy wool overcoats, silk ties, and festive millinery from Newport's finest outfitters.",
+      'Eleven young patients and former inmates enjoyed tea, gifts, and a lively "wax-work" entertainment staged by nurses and staff in a first-of-its-kind party at Newport Infirmary.',
     story: [
-      "Christmas in earlier decades was as much about stepping out in sharp winter attire as it was about exchanging parcels. Newport's outfitters and drapers advertised heavily in early December to catch bespoke tailoring orders before the holiday.",
-      "Elegantly illustrated newspaper boxes showcased belted tweed overcoats, fur-trimmed capes, and 'Pure Silk Ties in Presentation Boxes—The Gift Every Gentleman Appreciates.'",
-      "Fitting rooms stayed busy right up to Christmas Eve as customers collected pressed suits ready for church services and family dinners.",
+      "In December 1892, the eleven children currently in Newport Infirmary—joined by other youngsters treated there over the past year—were treated to tea and gifts from a Christmas tree, appreciating the warmth shown by matron Miss A. F. Flood and the nursing staff. The wards were brightly decorated with evergreens, Chinese lanterns, mural designs, and mottoes, while toys were provided for the children and suitable garments distributed to both young and adult patients.",
+      'The celebration continued in a waiting room of the outpatients\' wing, where a stage had been set up for a musical and "wax-work" entertainment before a full audience. Led by "showman" Mr. T. H. Hazell and his "boy" Mr. H. Packer, nurses, doctors, and other performers posed as figures including a "Chinese giant," Red Riding Hood, Little Bo-peep, Jack Sprat and his wife, Sleeping Beauty and the Prince, Priscilla and John Alden, Pygmalion and Galatea, Babes in the Wood, and King Cophetua and the Beggar Maid—an inaugural event the paper felt deserved to become an annual tradition.',
     ],
-    sourceNote: "Newport Outfitter & Draper Print Archive",
+    sourceNote: "South Wales Argus, 21st December, 1892",
+    sourceUrl: "https://www.newspapers.com/image/1147736776/",
     illustration: {
-      motif: "tailor",
-      accent: "#b56576",
-      caption: "Classic winter overcoat illustration from High Street.",
+      motif: "party",
+      accent: "#6b9e78",
+      caption:
+        "Children and staff gather around a decorated Christmas tree and stage in Newport Infirmary in December 1892.",
+      // Save your landscape image as public/images/days/day-14.jpg and uncomment:
+      // imageUrl: "/images/days/day-14.jpg",
     },
   },
   {
