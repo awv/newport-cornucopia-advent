@@ -297,8 +297,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#a44a3f",
       caption:
         "Patients, staff, and visitors gather around a decorated Christmas tree in a ward at Allt-yr-yn Hospital in December 1897.",
-      // Save your landscape image as public/images/days/day-12.jpg and uncomment:
-      // imageUrl: "/images/days/day-12.jpg",
+      imageUrl: "/images/days/day-12.jpg",
     },
   },
   {
@@ -320,8 +319,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#b56576",
       caption:
         "Shoppers browse shelves and counters packed with Christmas toys, leather goods, perfumes, and embroidered gifts at Reynolds and Company Limited's bazaar in December 1897.",
-      // Save your landscape image as public/images/days/day-13.jpg and uncomment:
-      // imageUrl: "/images/days/day-13.jpg",
+      imageUrl: "/images/days/day-13.jpg",
     },
   },
   {
