@@ -214,21 +214,22 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   {
     day: 9,
     category: "news",
-    era: "Post-War Decades",
-    title: "When Father Christmas Arrived in Newport",
-    location: "Newport Town Centre & Riverfront",
+    era: "December 1883",
+    title: "The Postman's Overwhelming Christmas Burden",
+    location: "High Street (at the corner with Stow Hill), Newport",
     summary:
-      "Newspaper reports of Santa's grand November and December arrivals—from vintage carriages to festive street parades.",
+      "While Christmas is a time of rest for most, the booming fashion of sending beautiful holiday cards has made it a season of exhausting, relentless toil for over-extended postal workers.",
     story: [
-      "Each year, the local press faithfully chronicled Father Christmas's official arrival in Newport. Whether stepping off a train at Newport High Street Station, riding through town in a horse-drawn coach, or waving from a decorated lorry, his arrival drew crowds of hundreds.",
-      "Store grottos quickly opened their velvet curtains, with children queueing patiently up wooden staircases to receive a small wrapped parcel and a whispered promise of good behaviour.",
-      "Old Argus photographs show rows of wide-eyed youngsters in knitted balaclavas and duffle coats, clutching their prized tickets to meet the man in red.",
+      'In December 1883, an article reprinted in the Monmouthshire Merlin from the Bristol Times and Mirror highlights the "extraordinary toil and trouble" that Christmas has become for post office employees. Since the fashion of sending festive cards had grown to such immense proportions, the postal authorities almost felt the custom would be "more honoured in the breach than in the observance." Despite pleading with the public to post early, the appeal was ignored. After a slow start on Saturday, the "deluge" began on Sunday, and by Monday morning, letters pouring in by the thousands completely inundated the night mail dispatch. To cope with this unprecedented flood, special mail trains were run, every available hand was called up, and young boys were hired to help carry the loads, with many an over-worked postman seen "labouring under his burden like a modern Atlas" down the street.',
+      'The volume of parcels also skyrocketed—with dispatches up three to one and deliveries five to one—necessitating six extra rural carts and fourteen conveyances running non-stop for three days to keep Newport\'s system from grinding to a halt. To make a difference, the paper argued that "if any set of men deserve good Christmas boxes, they are the postmen," a sentiment the Monmouthshire Merlin’s editor emphatically endorsed, assuring readers that this grueling portrait of exhausted "posties" was just as true for Newport and Cardiff as it was in Bristol.',
     ],
-    sourceNote: "South Wales Argus Winter Parade Reports",
+    sourceNote: "Monmouthshire Merlin, 28th December, 1883",
     illustration: {
-      motif: "santa",
+      motif: "highstreet",
       accent: "#c94c4c",
-      caption: "Crowds welcoming Father Christmas to Newport town centre.",
+      caption:
+        "Overloaded postmen and young assistants struggle through snow and slush on Newport's High Street in 1883, battling a mountain of Christmas mail outside the busy Post Office and clock tower.",
+      imageUrl: "/images/days/day-09.jpg",
     },
   },
   {
