@@ -24,7 +24,14 @@ interface AdventCalendarProps {
 
 const STORAGE_KEY = "newport-cornucopia-opened-days-v1";
 const STORAGE_EVENT = "newport-advent-storage";
-const FEATURED_DAYS = new Set([2, 7, 13, 24]);
+const FEATURED_DAYS = new Set([19, 2, 12, 24]);
+const GRID_DAY_ORDER = [
+  14, 3, 19, 7, 22,
+  11, 2, 16, 5, 20,
+  9, 1, 18, 12, 23,
+  6, 15, 4, 21, 10, 17,
+  8, 13, 24,
+];
 
 function subscribeOpenedDays(callback: () => void) {
   window.addEventListener("storage", callback);
@@ -200,6 +207,13 @@ export function AdventCalendar({
     return formatCountdown(initialState.nextUnlockAtIso, nowMs);
   }, [initialState.nextUnlockAtIso, nowMs]);
 
+  const orderedWindows = useMemo(() => {
+    const byDay = new Map(windows.map((w) => [w.day, w]));
+    return GRID_DAY_ORDER.map((day) => byDay.get(day)).filter(
+      (w): w is CalendarWindowView => w !== undefined
+    );
+  }, [windows]);
+
   return (
     <div className="relative min-h-screen overflow-x-hidden">
       {/* Seamless fixed Victorian damask & candlelight backdrop */}
@@ -279,7 +293,7 @@ export function AdventCalendar({
         {/* 24-Window Grid */}
         <section aria-label="24-day Advent Calendar">
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-            {windows.map((windowData) => (
+            {orderedWindows.map((windowData) => (
               <AdventWindow
                 key={windowData.day}
                 windowData={windowData}
