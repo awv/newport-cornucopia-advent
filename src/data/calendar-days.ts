@@ -463,22 +463,25 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   },
   {
     day: 20,
-    category: "advert",
-    era: "1930s–1970s",
-    title: "Christmas Pantomime & Cinema Listings",
-    location: "Newport Theatres & Picture Palaces",
+    category: "news",
+    era: "December 1891",
+    title: "Lord Tredegar's Christmas Gift of Parkland",
+    location: "Bellevue Lane, Waterloo Road & Cardiff Road, Newport",
     summary:
-      "Bold theatrical adverts inviting Newport audiences to 'Laugh Away the Winter Blues' at festive pantomimes and Boxing Day matinees.",
+      "Writing on Christmas Eve 1891, the Western Mail welcomes Lord Tredegar's announcement at the mayoral banquet that he will gift land for a public park—widely taken to be around twenty-four acres of grazing ground between Bellevue Lane and Waterloo Road.",
     story: [
-      "No Newport Christmas was complete without a trip to the theatre or picture palace. December newspaper entertainment pages burst with ornate typography announcing Cinderella, Aladdin, and Jack and the Beanstalk.",
-      "From historic stages to the grand Art Deco foyers of Newport's cinemas, matinee queues snaked down the pavement as families treated themselves to a festive afternoon out.",
-      "Adverts proudly boasted 'Lavish Costumes, Comedians of Renown, and Matinees Daily at 2.30pm'—promising magic for both children and grandparents.",
+      "Announced at the Newport mayoral banquet in December 1891 as a major Christmas gift, Lord Tredegar pledged land near the town suitable for a public park, overcoming long-standing obstacles over site and cost—leaving Newport with only laying-out and upkeep expenses. Although his lordship had not yet formally named the spot, it was widely understood to be a triangular stretch of six or seven grazing fields between Bellevue Lane and Waterloo Road covering roughly twenty-four acres.",
+      "Set along the hillside flanking the town end of Cardiff Road, the ground was praised for easy access and for commanding views over land, sea, a winding river, and busy commercial scenes from its higher reaches. The article also noted that the slope lent itself well to terraced landscaping, suggesting a few years of cultivation would make the park look very attractive.",
     ],
-    sourceNote: "Newport Theatre & Cinema Playbill Archive",
+    sourceNote: "Western Mail, 24th December, 1891",
+    sourceUrl: "https://newspapers.library.wales/view/3984039/3984043/63",
     illustration: {
-      motif: "theatre",
-      accent: "#b56576",
-      caption: "Vintage pantomime & matinee playbill notice.",
+      motif: "park",
+      accent: "#6b9e78",
+      caption:
+        "Grazing fields along the hillside between Bellevue Lane and Waterloo Road overlook Newport in December 1891 ahead of plans for a public park.",
+      // Save your landscape image as public/images/days/day-20.jpg and uncomment:
+      // imageUrl: "/images/days/day-20.jpg",
     },
   },
   {
