@@ -274,8 +274,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#d4a853",
       caption:
         "A shop window near the Town Hall displays novel toys, workboxes, desks, bags, and plated goods during the Christmas season in December 1871.",
-      // Save your landscape image as public/images/days/day-11.jpg and uncomment:
-      // imageUrl: "/images/days/day-11.jpg",
+      imageUrl: "/images/days/day-11.jpg",
     },
   },
   {
@@ -518,8 +517,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#a44a3f",
       caption:
         'Preparations and committee inspection of Christmas "hot-pots" and plum puddings at Newport Cattle Market ahead of Christmas 1900.',
-      // Save your landscape image as public/images/days/day-22.jpg and uncomment:
-      // imageUrl: "/images/days/day-22.jpg",
+      imageUrl: "/images/days/day-22.jpg",
     },
   },
   {
