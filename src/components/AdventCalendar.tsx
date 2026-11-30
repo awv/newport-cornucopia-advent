@@ -247,6 +247,14 @@ export function AdventCalendar({
                   : " • All 24 Windows Open"}
               </span>
 
+              <a
+                href="/api/reminder"
+                download
+                className="rounded-[3px] border border-[#d4a853]/35 bg-[#2a1518] px-3 py-1.5 font-semibold text-[#f6efe2] transition-colors hover:border-[#d4a853]/70 hover:bg-[#3a1d21] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f0cc7a]"
+              >
+                Daily Reminder (.ics)
+              </a>
+
               <button
                 type="button"
                 onClick={() => setSnowPaused((p) => !p)}
