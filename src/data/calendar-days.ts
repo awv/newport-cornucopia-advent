@@ -341,8 +341,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#6b9e78",
       caption:
         "Children and staff gather around a decorated Christmas tree and stage in Newport Infirmary in December 1892.",
-      // Save your landscape image as public/images/days/day-14.jpg and uncomment:
-      // imageUrl: "/images/days/day-14.jpg",
+      imageUrl: "/images/days/day-14.jpg",
     },
   },
   {
@@ -365,8 +364,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#d4a853",
       caption:
         "Shoppers browse festive counters lined with musical instruments, hampers, perfumes, toys, and cigars across Newport in December 1895.",
-      // Save your landscape image as public/images/days/day-15.jpg and uncomment:
-      // imageUrl: "/images/days/day-15.jpg",
+      imageUrl: "/images/days/day-15.jpg",
     },
   },
   {
@@ -388,8 +386,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#c94c4c",
       caption:
         "Festive shelves and counters at Cordey's Stores display Christmas fruits, bon-bons, cards, toys, games, and giftware in December 1898.",
-      // Save your landscape image as public/images/days/day-16.jpg and uncomment:
-      // imageUrl: "/images/days/day-16.jpg",
+      imageUrl: "/images/days/day-16.jpg",
     },
   },
   {
@@ -411,8 +408,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#a44a3f",
       caption:
         "Magistrates hear evidence at Newport Borough Police Court in February 1893 over a Christmas-night assault that began outside a Newport pub.",
-      // Save your landscape image as public/images/days/day-17.jpg and uncomment:
-      // imageUrl: "/images/days/day-17.jpg",
+      imageUrl: "/images/days/day-17.jpg",
     },
   },
   {
@@ -434,8 +430,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#6b9e78",
       caption:
         "Residents of the Stow Hill Alms House receive winter coal, tea, sugar, and beef orders for Christmas in December 1871.",
-      // Save your landscape image as public/images/days/day-18.jpg and uncomment:
-      // imageUrl: "/images/days/day-18.jpg",
+      imageUrl: "/images/days/day-18.jpg",
     },
   },
   {
@@ -546,8 +541,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#7ea8be",
       caption:
         "Late-night Christmas street musicians make a din in snowy Newport as neighbours look on in December 1875.",
-      // Save your landscape image as public/images/days/day-23.jpg and uncomment:
-      // imageUrl: "/images/days/day-23.jpg",
+      imageUrl: "/images/days/day-23.jpg",
     },
   },
   {
