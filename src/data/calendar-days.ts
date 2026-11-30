@@ -486,22 +486,25 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   },
   {
     day: 21,
-    category: "news",
-    era: "20th Century",
-    title: "Maindee & Pill High Street Festivities",
-    location: "Chepstow Road & Commercial Road",
+    category: "advert",
+    era: "December 1881",
+    title: "Cordey's Christmas Catalogue: Fruits, Cakes, and Curious Cosaques",
+    location: "35 & 35a High Street, Newport",
     summary:
-      "How Newport's vibrant neighbourhood high streets—Maindee and Pillgwenlly—dressed their own shop windows for local families.",
+      "T. Cordey's December 1881 list from 35 & 35a High Street advertises a wide festive selection, dominated by dozens of bonbons and cosaques (Christmas crackers) packed with eccentric novelties.",
     story: [
-      "While the town centre drew big weekend crowds, Newport's neighbourhood shopping districts had a festive heartbeat all their own. Along Chepstow Road in Maindee and Commercial Road in Pill, shopkeepers knew almost every customer by name.",
-      "Local butchers, haberdashers, and grocers decorated their own facades with paper garlands and painted holly berries on the glass.",
-      "News reports from the mid-20th century often praised the neighbourly spirit of these local streets—where credit books were settled amicably before Christmas and extra parcels were quietly tucked into baskets for families in need.",
+      "Advertising from 35 & 35a High Street in December 1881, proprietor T. Cordey offered a broad festive range of provisions and gifts. Shoppers could buy Christmas biscuits in ornamented tins (some with pocket calendars), Christmas nuts, creams, ice creams, sugar wafers, iced or ornamented fruit cakes, almond cakes, snow cake, Genoa cake, and sponge loaf, alongside French plums, prunes, crystallised and glacé fruits, fancy Metz fruit boxes, perfumed and soap gift boxes, Christmas tree ornaments, magic buttonhole flowers, and perfumed violets.",
+      'The standout feature of the list is a sprawling line-up of more than forty numbered boxes of bonbons and cosaques—the Victorian name for Christmas crackers—ranging from The Sixpenny Annual to Ma Fiancée and Popularity Cosaques. Among the most curious varieties were A peep into Futurity Cosaques (with "Electrical Matrimonial" amusements and twenty electrically answered questions), Mrs. Brown\'s Luggage from Paris and The Census Luggage Cosaque, The Pic-Nic (containing miniature plates of meat, fish, and bread), Darwinian Cosaques, Sea Serpent Crackers (with sea serpents, tortoises, and avengers), Rose Water Fountain Crackers, The Liberal Cosaque and The Conservative Cosaque, Anglo French Tunnel Cosaques with Game, and Baby Cosaques filled with baby shoes, bibs, bottles, puffs, tiny watches, and lockets.',
     ],
-    sourceNote: "Newport Neighbourhood Heritage Stories",
+    sourceNote: "Monmouthshire Merlin, 22nd December, 1881",
+    sourceUrl: "https://newspapers.library.wales/view/3407080/3407084/51/",
     illustration: {
-      motif: "highstreet",
+      motif: "bakery",
       accent: "#d4a853",
-      caption: "Neighbourhood shopfronts lit along Chepstow Road.",
+      caption:
+        "Festive shelves and counters at T. Cordey's High Street shop hold boxes of Christmas crackers, crystallised fruits, cakes, and tree ornaments in December 1881.",
+      // Save your landscape image as public/images/days/day-21.jpg and uncomment:
+      // imageUrl: "/images/days/day-21.jpg",
     },
   },
   {
