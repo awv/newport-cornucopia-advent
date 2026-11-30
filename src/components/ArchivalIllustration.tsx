@@ -13,6 +13,7 @@ const CATEGORY_FRAME_LABEL: Record<DayCategory, string> = {
   news: "SOUTH WALES ARCHIVE • PRESS DISPATCH",
   advert: "COMMERCIAL STREET • VINTAGE ADVERT",
   photo: "NEWPORT CORNUCOPIA • HISTORIC PLATE",
+  letter: "MONMOUTHSHIRE MERLIN • READER LETTER",
 };
 
 export function ArchivalIllustration({

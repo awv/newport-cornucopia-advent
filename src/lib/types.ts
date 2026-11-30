@@ -1,4 +1,4 @@
-export type DayCategory = "news" | "advert" | "photo";
+export type DayCategory = "news" | "advert" | "photo" | "letter";
 
 export interface AdventIllustration {
   motif:

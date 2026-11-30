@@ -529,22 +529,25 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   },
   {
     day: 23,
-    category: "advert",
-    era: "Mid-20th Century",
-    title: "Teasers for the Great January & Boxing Day Sales",
-    location: "Commercial Street, Newport",
+    category: "letter",
+    era: "December 1875",
+    title: 'Complaints Over Late-Night Christmas Street "Music"',
+    location: "Newport",
     summary:
-      "Historic 'After-Christmas Clearance' notices promising dramatic reductions on winter coats, linens, and left-over festive stock.",
+      'Writing to the Monmouthshire Merlin on 20th December 1875 (published 24th December), a correspondent signing himself "Watchful" complains about noisy late-night Christmas street bands in Newport and criticises residents and beerhouse-keepers who reward them with money or drink.',
     story: [
-      "Even before the turkey was carved, Newport's sharp-eyed retailers were already planting seeds for the post-Christmas rush. Late-December newspaper columns carried crisp teasers for 'Our Unrivalled Winter Clearance.'",
-      "Householders saved Christmas gift money and postal orders to snap up marked-down blankets, tableware, and winter footwear once the doors reopened after the holiday.",
-      "Some of the queues outside Newport's department stores in the 1950s and 60s began before dawn in the biting cold.",
+      'In a letter headed "Street \'Music\' in Newport" and dated 20th December 1875, "Watchful" objects to young men parading the town\'s streets for hours into the night during the Christmas season, making din that he likens—via a quotation from Captain Cook on drum-beating and horn-blowing—to rowdy revelry. He argues that much of the blame rests with householders who hand over beer or money simply to move the performers along, only for them to return before long.',
+      '"Watchful" reserves sharper criticism for beerhouse-keepers who encourage the bands for trade, complaining that Christmas celebrations, smoking, drinking, swearing, quarrelling, and fighting go on together in the same room. He urges respectable residents and householders to withhold money and beer as a simple way to curb the disturbance, adding a postscript arguing that the example set by wealthier citizens matters more than lecturing people on education or the Free Library.',
     ],
-    sourceNote: "Newport Retail & Newspaper Archive",
+    sourceNote: "Monmouthshire Merlin, 24th December, 1875",
+    sourceUrl: "https://newspapers.library.wales/view/3441580/3441584/26/",
     illustration: {
-      motif: "clearance",
-      accent: "#a44a3f",
-      caption: "Vintage 'Great Winter Clearance' newspaper notice.",
+      motif: "carols",
+      accent: "#7ea8be",
+      caption:
+        "Late-night Christmas street musicians make a din in snowy Newport as neighbours look on in December 1875.",
+      // Save your landscape image as public/images/days/day-23.jpg and uncomment:
+      // imageUrl: "/images/days/day-23.jpg",
     },
   },
   {

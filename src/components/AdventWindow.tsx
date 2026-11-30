@@ -16,12 +16,14 @@ const CATEGORY_LABELS: Record<DayCategory, string> = {
   news: "News Story",
   advert: "Vintage Advert",
   photo: "Historic Photo",
+  letter: "Reader Letter",
 };
 
 const CATEGORY_BADGE_STYLES: Record<DayCategory, string> = {
   news: "bg-[#9e2a2b]/15 text-[#7f1f20] border-[#9e2a2b]/30",
   advert: "bg-[#d4a853]/25 text-[#6d4f16] border-[#b78a34]/40",
   photo: "bg-[#234e44]/15 text-[#183a32] border-[#234e44]/30",
+  letter: "bg-[#5b4636]/15 text-[#4a3728] border-[#5b4636]/30",
 };
 
 export function AdventWindow({
