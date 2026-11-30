@@ -19,6 +19,7 @@ import { StoryModal } from "./StoryModal";
 interface AdventCalendarProps {
   initialState: CalendarState;
   windows: CalendarWindowView[];
+  previewToken?: string;
 }
 
 const STORAGE_KEY = "newport-cornucopia-opened-days-v1";
@@ -63,7 +64,11 @@ function formatCountdown(targetIso: string, nowMs: number): string {
   )}m ${String(seconds).padStart(2, "0")}s`;
 }
 
-export function AdventCalendar({ initialState, windows }: AdventCalendarProps) {
+export function AdventCalendar({
+  initialState,
+  windows,
+  previewToken,
+}: AdventCalendarProps) {
   const openedDaysRaw = useSyncExternalStore(
     subscribeOpenedDays,
     getOpenedDaysSnapshot,
@@ -130,7 +135,10 @@ export function AdventCalendar({ initialState, windows }: AdventCalendarProps) {
       setSealedNotice(null);
 
       try {
-        const res = await fetch(`/api/day/${day}`, { cache: "no-store" });
+        const query = previewToken
+          ? `?preview=${encodeURIComponent(previewToken)}`
+          : "";
+        const res = await fetch(`/api/day/${day}${query}`, { cache: "no-store" });
         const data = await res.json();
 
         if (!res.ok) {
@@ -150,7 +158,7 @@ export function AdventCalendar({ initialState, windows }: AdventCalendarProps) {
         setOpeningDay(null);
       }
     },
-    [markDayOpened]
+    [markDayOpened, previewToken]
   );
 
   const handleSelectWindow = useCallback(
@@ -226,9 +234,9 @@ export function AdventCalendar({ initialState, windows }: AdventCalendarProps) {
             </p>
 
             <p className="mx-auto mt-3.5 max-w-xl text-sm leading-relaxed text-[#cfd9d5] sm:text-[15px]">
-              Unseal a window each day of Advent to step back into Newport&apos;s
-              Victorian and 20th-century Christmases—from newspaper dispatches
-              and festive adverts to winter scenes across the town.
+              Open a window each day of Advent to step back into Newport&apos;s
+              Victorian Christmases—featuring 19th-century newspaper stories,
+              festive adverts, and winter scenes across the town.
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-3 border-t border-[#d4a853]/25 pt-4 text-xs">
@@ -236,7 +244,7 @@ export function AdventCalendar({ initialState, windows }: AdventCalendarProps) {
                 {initialState.londonDateLabel}
                 {initialState.nextUnlockDay !== null && countdownText
                   ? ` • Window ${initialState.nextUnlockDay} in ${countdownText}`
-                  : " • All 24 Windows Unsealed"}
+                  : " • All 24 Windows Open"}
               </span>
 
               <button

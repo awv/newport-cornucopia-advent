@@ -1,11 +1,21 @@
+import { timingSafeEqual } from "node:crypto";
 import type { CalendarState } from "./types";
 
 export const LONDON_TIMEZONE = "Europe/London";
 export const TOTAL_ADVENT_DAYS = 24;
 
-// Temporary override while building/previewing all 24 days.
-// Set to false before going live to enforce strict Europe/London date gating.
-export const TEMPORARILY_UNLOCK_ALL = true;
+// Strict server-side Europe/London date gating enabled.
+export const TEMPORARILY_UNLOCK_ALL = false;
+
+export function isValidPreviewToken(token?: string | null): boolean {
+  const expected = process.env.ADMIN_PREVIEW_TOKEN?.trim();
+  if (!expected || !token) return false;
+
+  const a = Buffer.from(token.trim());
+  const b = Buffer.from(expected);
+  if (a.length !== b.length) return false;
+  return timingSafeEqual(a, b);
+}
 
 interface LondonDateParts {
   year: number;

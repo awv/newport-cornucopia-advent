@@ -159,7 +159,7 @@ export function AdventWindow({
           <div className="relative flex items-center justify-between text-[11px]">
             {unlocked ? (
               <span className="font-medium italic text-[#e7c784]">
-                {isOpened ? "Opened" : "Unseal window"}
+                {isOpened ? "Opened" : "Unopened"}
               </span>
             ) : (
               <span className="text-[#69827b]">Opens Dec {day}</span>

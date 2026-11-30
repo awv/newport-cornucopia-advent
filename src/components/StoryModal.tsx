@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import type { AdventDayContent, DayCategory } from "@/lib/types";
+import type { AdventDayContent } from "@/lib/types";
 import { ArchivalIllustration } from "./ArchivalIllustration";
 
 interface StoryModalProps {
@@ -12,12 +12,6 @@ interface StoryModalProps {
   onClose: () => void;
   onNavigateDay: (day: number) => void;
 }
-
-const CATEGORY_LABELS: Record<DayCategory, string> = {
-  news: "Monmouthshire Dispatch",
-  advert: "Vintage Advertisement",
-  photo: "Historic Newport Plate",
-};
 
 let supportsDisplayTransition: boolean | undefined;
 
@@ -171,18 +165,13 @@ export function StoryModal({
         <div className="flex items-center justify-between gap-3 border-b border-[#dccbb0] bg-[#efe3cd] px-5 py-3.5 sm:px-7">
           <div className="flex flex-wrap items-center gap-2">
             {dayContent && (
-              <>
-                <span className="inline-flex items-center rounded-full bg-[#9e2a2b] px-3 py-0.5 text-xs font-semibold text-[#f6efe2]">
-                  December {dayContent.day}
-                </span>
-                <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[#6d593e]">
-                  {CATEGORY_LABELS[dayContent.category]}
-                </span>
-              </>
+              <span className="inline-flex items-center rounded-full bg-[#9e2a2b] px-3 py-0.5 text-xs font-semibold text-[#f6efe2]">
+                December {dayContent.day}
+              </span>
             )}
             {loading && !dayContent && (
               <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[#6d593e]">
-                Unsealing Keepsake…
+                Opening Keepsake…
               </span>
             )}
           </div>
@@ -285,7 +274,7 @@ export function StoryModal({
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 font-semibold text-[#8c2728] underline decoration-[#8c2728]/40 underline-offset-2 transition-colors hover:text-[#651718]"
                   >
-                    View original archive →
+                    View original article →
                   </a>
                 )}
               </footer>
@@ -296,27 +285,33 @@ export function StoryModal({
         {/* Footer Navigation */}
         {dayContent && (
           <div className="flex items-center justify-between border-t border-[#dccbb0] bg-[#efe3cd] px-5 py-3 sm:px-7">
-            <button
-              type="button"
-              disabled={!hasPrev}
-              onClick={() => onNavigateDay(currentDay - 1)}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-[#c7b392] bg-[#f8f2e6] px-3 py-1.5 text-xs font-semibold text-[#3f3223] transition-colors hover:bg-[#e5d5ba] disabled:cursor-not-allowed disabled:opacity-40"
-            >
-              ← Dec {currentDay - 1}
-            </button>
+            <div className="min-w-[5rem]">
+              {hasPrev && (
+                <button
+                  type="button"
+                  onClick={() => onNavigateDay(currentDay - 1)}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#c7b392] bg-[#f8f2e6] px-3 py-1.5 text-xs font-semibold text-[#3f3223] transition-colors hover:bg-[#e5d5ba]"
+                >
+                  ← Dec {currentDay - 1}
+                </button>
+              )}
+            </div>
 
             <span className="text-xs font-medium text-[#735e43]">
               Newport Cornucopia
             </span>
 
-            <button
-              type="button"
-              disabled={!hasNext}
-              onClick={() => onNavigateDay(currentDay + 1)}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-[#c7b392] bg-[#f8f2e6] px-3 py-1.5 text-xs font-semibold text-[#3f3223] transition-colors hover:bg-[#e5d5ba] disabled:cursor-not-allowed disabled:opacity-40"
-            >
-              Dec {currentDay + 1} →
-            </button>
+            <div className="flex min-w-[5rem] justify-end">
+              {hasNext && (
+                <button
+                  type="button"
+                  onClick={() => onNavigateDay(currentDay + 1)}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#c7b392] bg-[#f8f2e6] px-3 py-1.5 text-xs font-semibold text-[#3f3223] transition-colors hover:bg-[#e5d5ba]"
+                >
+                  Dec {currentDay + 1} →
+                </button>
+              )}
+            </div>
           </div>
         )}
       </div>

@@ -4,6 +4,7 @@ import {
   getLondonCalendarState,
   getUnlockTimestampIso,
   isDayUnlocked,
+  isValidPreviewToken,
   TOTAL_ADVENT_DAYS,
 } from "@/lib/date-gate";
 
@@ -13,12 +14,14 @@ const NO_STORE_HEADERS = {
 };
 
 export async function GET(
-  _request: Request,
+  request: Request,
   context: { params: Promise<{ day: string }> }
 ) {
   await connection();
   const { day: rawDay } = await context.params;
   const day = Number(rawDay);
+  const url = new URL(request.url);
+  const hasValidPreview = isValidPreviewToken(url.searchParams.get("preview"));
 
   if (!Number.isInteger(day) || day < 1 || day > TOTAL_ADVENT_DAYS) {
     return NextResponse.json(
@@ -29,7 +32,7 @@ export async function GET(
 
   const state = getLondonCalendarState();
 
-  if (!isDayUnlocked(day)) {
+  if (!hasValidPreview && !isDayUnlocked(day)) {
     return NextResponse.json(
       {
         error: `Window ${day} is sealed until December ${day} (midnight UK time).`,

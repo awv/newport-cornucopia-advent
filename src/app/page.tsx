@@ -5,12 +5,31 @@ import { AdventCalendar } from "@/components/AdventCalendar";
 import {
   getLondonCalendarState,
   getUnlockTimestampIso,
+  isValidPreviewToken,
+  TOTAL_ADVENT_DAYS,
 } from "@/lib/date-gate";
 import type { CalendarWindowView } from "@/lib/types";
 
-async function AdventCalendarLoader() {
+async function AdventCalendarLoader({
+  searchParams,
+}: {
+  searchParams: Promise<{ preview?: string }>;
+}) {
   await connection();
-  const calendarState = getLondonCalendarState();
+  const params = await searchParams;
+  const validPreviewToken = isValidPreviewToken(params.preview)
+    ? params.preview?.trim()
+    : undefined;
+
+  const baseState = getLondonCalendarState();
+  const calendarState = validPreviewToken
+    ? {
+        ...baseState,
+        unlockedUpToDay: TOTAL_ADVENT_DAYS,
+        nextUnlockDay: null,
+        nextUnlockAtIso: null,
+      }
+    : baseState;
 
   const windows: CalendarWindowView[] = ADVENT_DAYS.map((entry) => {
     if (entry.day <= calendarState.unlockedUpToDay) {
@@ -32,10 +51,20 @@ async function AdventCalendarLoader() {
     };
   });
 
-  return <AdventCalendar initialState={calendarState} windows={windows} />;
+  return (
+    <AdventCalendar
+      initialState={calendarState}
+      windows={windows}
+      previewToken={validPreviewToken}
+    />
+  );
 }
 
-export default function HomePage() {
+export default function HomePage({
+  searchParams,
+}: {
+  searchParams: Promise<{ preview?: string }>;
+}) {
   return (
     <Suspense
       fallback={
@@ -44,7 +73,7 @@ export default function HomePage() {
         </div>
       }
     >
-      <AdventCalendarLoader />
+      <AdventCalendarLoader searchParams={searchParams} />
     </Suspense>
   );
 }

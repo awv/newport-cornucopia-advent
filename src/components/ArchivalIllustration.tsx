@@ -36,11 +36,8 @@ export function ArchivalIllustration({
             className="block h-auto max-h-[55dvh] w-full object-contain sepia-[0.14]"
           />
         </div>
-        <figcaption className="mt-2 flex items-center justify-between gap-3 text-xs text-[#5b4c39]">
-          <span className="italic">{illustration.caption}</span>
-          <span className="shrink-0 font-semibold uppercase tracking-wider text-[#7c6548]">
-            {era}
-          </span>
+        <figcaption className="mt-2 text-center text-xs italic text-[#5b4c39]">
+          {illustration.caption}
         </figcaption>
       </figure>
     );
