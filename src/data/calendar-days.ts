@@ -506,22 +506,25 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   },
   {
     day: 22,
-    category: "photo",
-    era: "Early–Mid 20th Century",
-    title: "Newport Docks in Winter Mist",
-    location: "Alexandra Docks, Newport",
+    category: "news",
+    era: "December 1900",
+    title: 'Christmas "Hot-Pots" for Newport Families in 1900',
+    location: "Midland Bank Chambers & Newport Cattle Market, Newport",
     summary:
-      "Cargo vessels and dockside cranes shrouded in December mist as crews prepared to spend Christmas in port.",
+      'Across mid- and late December 1900, the South Wales Argus follows the Newport Christmas "Hot Pot" Fund as it gathers subscriptions and provisions—including 150 lbs of beef and 50 lbs of suet from Messrs. Duckham Bros—before guests inspect the prepared beef-and-potato hot-pots and plum puddings at Newport Cattle Market ahead of Christmas distribution.',
     story: [
-      "Throughout the 19th and 20th centuries, ships from every corner of the globe moored in Newport's Alexandra Docks. For merchant seamen whose voyages kept them away from home on December 25, Newport became their temporary Christmas port.",
-      "Foghorns echoed across the estuary on misty winter nights while cranes rested beside stacked timber and coal tips.",
-      "Local seamen's missions and dockland charities worked tirelessly every December to ensure visiting crews received warm meals, woollen scarves, and a genuine Welsh welcome.",
+      "Earlier in December 1900, the campaign to provide a hot Christmas Day dinner for 1,000 poor families in Newport was steadily gaining ground, with the subscription list growing and collection boxes available via Midland Bank Chambers for collectors and suggested workplace collections. Early food pledges included 150 lbs of beef and 50 lbs of suet from Messrs. Duckham Bros, alongside hopes that other local firms would supply flour and fruit for the puddings.",
+      'By Monday, 24th December 1900, the Newport Christmas "Hot Pot" Fund committee invited guests—including Dr. Harris, M.P., and Mrs. Harris, Colonel Wallis, Councillor J. Liscombe, local J.P.s, and honorary secretaries Messrs. A. S. and R. F. Williams—to inspect the provisions at Newport Cattle Market. In the well-stocked poultry shed, women peeled onions, butchers cut meat, and Mr. G. Dowdall oversaw sample cooking of tins of beef, potatoes, and onions under paste (made in sizes for families of three, six, and nine) paired with plum puddings weighing from 1 lb to 3 lbs. After tasting and approving the samples, the pots were to go out to local bakehouses overnight for baking the next morning and collection by ticket holders—with tickets issued to 316 carefully selected families representing over 2,000 people.',
     ],
-    sourceNote: "Newport Cornucopia — Maritime & Docks Archive",
+    sourceNote: "South Wales Argus, 24th December, 1900",
+    sourceUrl: "https://www.newspapers.com/image/1143519476",
     illustration: {
-      motif: "docks",
-      accent: "#7ea8be",
-      caption: "Moored vessels and cranes in winter mist at Alexandra Docks.",
+      motif: "market",
+      accent: "#a44a3f",
+      caption:
+        'Preparations and committee inspection of Christmas "hot-pots" and plum puddings at Newport Cattle Market ahead of Christmas 1900.',
+      // Save your landscape image as public/images/days/day-22.jpg and uncomment:
+      // imageUrl: "/images/days/day-22.jpg",
     },
   },
   {
