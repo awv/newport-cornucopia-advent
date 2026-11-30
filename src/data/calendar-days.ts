@@ -258,22 +258,22 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   {
     day: 11,
     category: "news",
-    era: "January 1870",
-    title: "Gas Jets and Prize Meat at the Christmas Show",
-    location: "Commercial Street, Crane Street & Market Street, Newport",
+    era: "December 1871",
+    title: "Grotesque Toys and Fancy Goods Near the Town Hall",
+    location: "Near the Town Hall, Newport",
     summary:
-      "Held on the night of 23 December 1869, Newport's Christmas Meat Show lit up Commercial Street with gas-jet displays, decorated carcasses, and livestock from across Monmouthshire and beyond.",
+      "Writing in late December 1871, the Monmouthshire Merlin highlights Mr. F. Martin's window display of novel toys and practical fancy goods near Newport's Town Hall.",
     story: [
-      "Held on the night of 23 December 1869, Newport's Christmas Meat Show drew crowds with ornamental displays and glowing gas-jet illuminations along Commercial Street. Mr. Pullen featured a large gas star alongside heifers, a fat cow, Leicester and Welsh wether sheep, and two rabbits from Pontnewynydd, while Mr. John Richards lit his own name in gas and dressed his shop with pendants and crowns. His stock ranged from a shorthorn heifer from Herefordshire and cattle from Llanover and Kemeys to Welsh wethers from the flocks of Lady Llanover and Mr. Fothergill.",
-      'Further along the route, Mr. David Lewis showed an ox, heifers, a calf, Welsh and Downs sheep, and porkers, while Mr. Lloyd illuminated a pig and his initials in gas under a "Success to trade" motto, offering heifers, wethers, porkers, and bacons. In Crane Street, Mr. Ritchings displayed porkers and Mr. John Littlehales showed dressed porkers, while Mr. Lawrence brought a Newport Cattle Show-commended shorthorn heifer alongside other cattle and sheep, Mr. Thomas Lewis made a show without sending particulars, and Mr. William Morgan in Market Street offered Hereford heifers, a fat cow, and wethers.',
+      'Near the Town Hall in December 1871, Mr. F. Martin filled his shop window with a wide and varied display of toys aimed at delighting younger shoppers. The notice describes these seasonal items as being of a "most grotesque and novel description," framing them as essential additions to Christmas festivities.',
+      "Alongside the toys, the window showcased practical and decorative items suited to seasonal gift-buying. Stock included workboxes, desks, bags, plated goods, and a broad assortment of standard fancy-goods shop wares.",
     ],
-    sourceNote: "Monmouthshire Merlin, 1st January, 1870",
-    sourceUrl: "https://newspapers.library.wales/view/3438779/3438782/12/",
+    sourceNote: "Monmouthshire Merlin, 29th December, 1871",
+    sourceUrl: "https://newspapers.library.wales/view/3403815/3403820/41",
     illustration: {
-      motif: "lights",
+      motif: "arcade",
       accent: "#d4a853",
       caption:
-        "Gas-lit shopfronts and decorated meat displays line Newport's streets during the Christmas Meat Show on the night of 23 December 1869.",
+        "A shop window near the Town Hall displays novel toys, workboxes, desks, bags, and plated goods during the Christmas season in December 1871.",
       // Save your landscape image as public/images/days/day-11.jpg and uncomment:
       // imageUrl: "/images/days/day-11.jpg",
     },
