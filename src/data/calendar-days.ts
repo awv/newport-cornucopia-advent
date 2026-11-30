@@ -440,22 +440,25 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   },
   {
     day: 19,
-    category: "photo",
-    era: "Opened 1894",
-    title: "Belle Vue Park in Wintertime",
-    location: "Waterloo Road, Newport",
+    category: "news",
+    era: "December 1849",
+    title: "Puzzles, Music, and Prizes in The Family Friend",
+    location: "Newport",
     summary:
-      "Snow-dusted paths and the Victorian glass conservatory standing serene in Newport's beloved hillside park.",
+      "Writing in late December 1849, the Monmouthshire Merlin promotes the January issue of The Family Friend, featuring a prize enigma, a willow-pattern puzzle, music, and domestic articles available in Newport.",
     story: [
-      "Opened in 1894 and designed by Thomas Mawson, Belle Vue Park has been Newport's green sanctuary for more than 130 years. In December, its winding paths and cast-iron bandstand take on a quiet, painterly stillness.",
-      "The Victorian conservatory offered a warm refuge from the biting wind off the Bristol Channel, filled with winter greenery while frost patterns formed on the glass panes.",
-      "On Boxing Day afternoons, families still stroll the avenues to walk off Christmas dinner and admire the winter light across the park.",
+      'In late December 1849, the Monmouthshire Merlin drew readers\' attention to the January issue of The Family Friend, highlighting a prize enigma with three awards—a gold watch first, followed by two sets of books—and the words and music to Alexander Lee\'s song and chorus, "There\'s a power can conquer the sword!" The number also included a Chinese puzzle based on the familiar willow-pattern blue plate, described as a lovers\' labyrinth and oracle, alongside chess problems and games by Herr Harrwitz.',
+      'Readers could also expect a piece for housewives on the month\'s food and cookery with five engravings of animal joints, plus tales, sketches, papers on science, poetry, etiquette and good breeding, natural history notes, and a steel plate titled "Rustic Civility". The notice stated that Monmouthshire Merlin readers could buy the twopenny issue in Newport from stationer Mr. William Pitt and bookseller Mrs. Edwards.',
     ],
-    sourceNote: "Newport Cornucopia — Parks & Gardens Collection",
+    sourceNote: "Monmouthshire Merlin, 29th December, 1849",
+    sourceUrl: "https://newspapers.library.wales/view/3394776/3394778/15",
     illustration: {
-      motif: "park",
+      motif: "arcade",
       accent: "#6b9e78",
-      caption: "Belle Vue Park's Victorian conservatory in winter frost.",
+      caption:
+        "Newport readers browse puzzles, sheet music, and domestic guides in the January issue of The Family Friend in December 1849.",
+      // Save your landscape image as public/images/days/day-19.jpg and uncomment:
+      // imageUrl: "/images/days/day-19.jpg",
     },
   },
   {
