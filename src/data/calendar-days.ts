@@ -457,8 +457,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#6b9e78",
       caption:
         "Newport readers browse puzzles, sheet music, and domestic guides in the January issue of The Family Friend in December 1849.",
-      // Save your landscape image as public/images/days/day-19.jpg and uncomment:
-      // imageUrl: "/images/days/day-19.jpg",
+      imageUrl: "/images/days/day-19.jpg",
     },
   },
   {
@@ -480,8 +479,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#6b9e78",
       caption:
         "Grazing fields along the hillside between Bellevue Lane and Waterloo Road overlook Newport in December 1891 ahead of plans for a public park.",
-      // Save your landscape image as public/images/days/day-20.jpg and uncomment:
-      // imageUrl: "/images/days/day-20.jpg",
+      imageUrl: "/images/days/day-20.jpg",
     },
   },
   {
@@ -503,8 +501,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#d4a853",
       caption:
         "Festive shelves and counters at T. Cordey's High Street shop hold boxes of Christmas crackers, crystallised fruits, cakes, and tree ornaments in December 1881.",
-      // Save your landscape image as public/images/days/day-21.jpg and uncomment:
-      // imageUrl: "/images/days/day-21.jpg",
+      imageUrl: "/images/days/day-21.jpg",
     },
   },
   {
