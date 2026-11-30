@@ -418,21 +418,24 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   {
     day: 18,
     category: "news",
-    era: "1947, 1962–63 & 1981",
-    title: "The Coldest Newport Christmases on Record",
-    location: "Across Newport & Gwent",
+    era: "December 1871",
+    title: "Coal, Beef, Tea, and Sugar for the Poor at Christmas",
+    location: "Alms House, Stow Hill, Newport",
     summary:
-      "South Wales Argus reports of frozen pipes, snowbound valleys buses, and impromptu tobogganing on Newport's steep hillsides.",
+      "Writing in late December 1871, the Monmouthshire Merlin reports on festive charitable gifts of coal, beef, tea, and sugar distributed to residents of the Stow Hill Alms House and other poor folk in Newport.",
     story: [
-      "While maritime South Wales often sees mild, damp Decembers, Newport has endured unforgettable big freezes—most famously the legendary winters of 1947, 1962–63, and 1981.",
-      "Contemporary Argus headlines reported frozen water mains, delayed milk deliveries, and brave postmen trudging through knee-deep drifts to deliver Christmas cards on time.",
-      "For local schoolchildren, however, snow meant only one thing: borrowing tin trays and wooden sledges to race down the slopes of Belle Vue Park, Ridgeway, and Beechwood.",
+      "During the festive season in December 1871, the Mayor and other local benefactors provided Christmas relief for the poor in Newport. Each resident of the Alms House on Stow Hill received a supply of coal from the Mayor, while his sister, Miss Harrhy, added gifts of tea and sugar.",
+      "Dr. Woollett followed his usual custom by supplying orders for beef, enabling the Alms House residents to enjoy a special Christmas meal alongside better-off neighbours. Separately, Mr. G. W. Jones continued a practice he had maintained for several years by handing out beef orders to a number of poor people.",
     ],
-    sourceNote: "South Wales Argus Weather & Winter Archives",
+    sourceNote: "Monmouthshire Merlin, 29th December, 1871",
+    sourceUrl: "https://newspapers.library.wales/view/3403815/3403820/41",
     illustration: {
-      motif: "snow",
-      accent: "#7ea8be",
-      caption: "Heavy December snowfall blanketing Newport's hillsides.",
+      motif: "hamper",
+      accent: "#6b9e78",
+      caption:
+        "Residents of the Stow Hill Alms House receive winter coal, tea, sugar, and beef orders for Christmas in December 1871.",
+      // Save your landscape image as public/images/days/day-18.jpg and uncomment:
+      // imageUrl: "/images/days/day-18.jpg",
     },
   },
   {
