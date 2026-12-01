@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 
 const fraunces = Fraunces({
@@ -54,6 +55,17 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col bg-[#0b1715] text-[#f6efe2]">
         {children}
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-KGZHSFQK"
+          strategy="afterInteractive"
+        />
+        <Script id="google-tag-manager" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          `}
+        </Script>
       </body>
     </html>
   );
