@@ -56,14 +56,15 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col bg-[#0b1715] text-[#f6efe2]">
         {children}
         <Script
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-KGZHSFQK"
+          src="https://www.googletagmanager.com/gtag/js?id=G-7PZVTC0875"
           strategy="afterInteractive"
         />
-        <Script id="google-tag-manager" strategy="afterInteractive">
+        <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
+            gtag('config', 'G-7PZVTC0875');
           `}
         </Script>
       </body>
