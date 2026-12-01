@@ -15,9 +15,31 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://advent.newportcornucopia.co.uk"),
   title: "Newport Cornucopia — Christmas Advent Calendar",
   description:
-    "Open a window each day in December to discover festive news stories, vintage adverts, and historic photographs from Newport, South Wales.",
+    "Open a window each day in December to discover Victorian Christmas stories and adverts from Newport.",
+  openGraph: {
+    type: "website",
+    url: "https://advent.newportcornucopia.co.uk",
+    siteName: "Newport Cornucopia",
+    title: "Newport Cornucopia — Victorian Christmas Advent Calendar",
+    description:
+      "Open a window each day in December to discover Victorian Christmas stories and adverts from Newport.",
+    images: [
+      {
+        url: "/images/adventcalendar.jpg",
+        alt: "Newport Cornucopia Victorian Christmas Advent Calendar",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Newport Cornucopia — Victorian Christmas Advent Calendar",
+    description:
+      "Open a window each day in December to discover Victorian Christmas stories and adverts from Newport.",
+    images: ["/images/adventcalendar.jpg"],
+  },
 };
 
 export default function RootLayout({
