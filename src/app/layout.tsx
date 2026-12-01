@@ -28,7 +28,7 @@ export const metadata: Metadata = {
       "Open a window each day in December to discover Victorian Christmas stories and adverts from Newport.",
     images: [
       {
-        url: "/images/adventcalendar.jpg",
+        url: "/images/adventcalendar.jpg?v=2",
         alt: "Newport Cornucopia Victorian Christmas Advent Calendar",
       },
     ],
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: "Newport Cornucopia — Victorian Christmas Advent Calendar",
     description:
       "Open a window each day in December to discover Victorian Christmas stories and adverts from Newport.",
-    images: ["/images/adventcalendar.jpg"],
+    images: ["/images/adventcalendar.jpg?v=2"],
   },
 };
 
