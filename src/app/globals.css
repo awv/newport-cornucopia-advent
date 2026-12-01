@@ -71,6 +71,38 @@ body {
     animation: snowfall var(--snow-duration, 12s) linear infinite;
     animation-delay: var(--snow-delay, 0s);
   }
+
+  .victorian-loader-glow {
+    animation: lantern-glow 2.2s ease-in-out infinite;
+  }
+
+  .victorian-loader-star {
+    animation: star-twinkle 2.6s ease-in-out infinite;
+  }
+}
+
+@keyframes lantern-glow {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: scale(0.97);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes star-twinkle {
+  0%,
+  100% {
+    opacity: 0.6;
+    transform: rotate(0deg) scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: rotate(12deg) scale(1.08);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
