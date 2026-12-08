@@ -545,21 +545,23 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
   {
     day: 24,
     category: "news",
-    era: "Timeless Newport Tradition",
-    title: "Christmas Eve Midnight Bells Across Newport",
-    location: "From Caerleon Road to the River Usk",
+    era: "December 1842",
+    title: "Music, Mayhem, and Pugilistic Police: Christmas in Monmouth, 1842",
+    location: "Monmouth",
     summary:
-      "A quiet, atmospheric look at Newport on Christmas Eve as the last buses depart and midnight bells ring out across the city.",
+      "Christmas Eve and morning in Monmouth proved an unusually wakeful and disorderly affair, echoing with Methodist hymns, juvenile carols, a town band, and street scuffles that swept up one of the town's newly appointed constables.",
     story: [
-      "By eleven o'clock on Christmas Eve, the bustle of Commercial Street and Newport Market has faded into silence. Paper scraps swirl gently past darkened shop windows, and the last red buses head out toward Malpas, Bettws, and Ringland.",
-      "Inside terraced houses from Caerleon Road to Pill, stockings are hung, mince pies are set beside the hearth, and families gather in warm living rooms.",
-      "At the stroke of midnight, the bells of St Woolos Cathedral and parish churches across the city ring out over the River Usk—welcoming Christmas Day to Newport once again.",
+      "Christmas Eve and morning in 1842 proved an exceptionally wakeful occasion for the inhabitants of Monmouth, as the town's traditional holiday celebrations descended into a cacophony of music, merriment, and late-night uproar. On Saturday and Sunday morning, the streets filled with a competing symphony of seasonal sounds, ranging from the pious melodies of the 'Primitives' (Primitive Methodists) and the eager carols of juvenile singers to the more harmonious tunes of the town band. Yet as night fell, the festive air was heavily punctuated by the 'boisterous revelries of their Bacchanalian sons,' ensuring few in the borough got much sleep.",
+      "As the hours progressed, the holiday spirit gave way to more than usual noise and disorder, with rows and fistfights succeeding each other throughout the night in the snowy streets. Most disgraceful among these disturbances, however, was a brawl in which one of Monmouth's newly appointed police constables—meant to keep the peace—instead abandoned his duty and figured as the primary 'pugilistic hero' of the fray. In the aftermath of the chaotic Christmas weekend, local commentators dryly noted that the civic authorities would do well to bring their over-enthusiastic officer to book.",
     ],
-    sourceNote: "Newport Cornucopia — Christmas Eve Finale",
+    sourceNote: "Monmouthshire Merlin, 31st December, 1842",
+    sourceUrl: "https://newspapers.library.wales/view/3393843/3393846",
     illustration: {
-      motif: "bells",
-      accent: "#d4a853",
-      caption: "Midnight bells ringing out over a quiet winter Newport.",
+      motif: "carols",
+      accent: "#9c3b3b",
+      caption:
+        "A wakeful Christmas Eve and early morning in Monmouth, 1842, where caroling juveniles and band musicians share the snowy streets with carousing revelers and a pugilistic constable.",
+      imageUrl: "/images/days/day-24.jpg",
     },
   },
 ];
