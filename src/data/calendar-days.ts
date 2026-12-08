@@ -270,8 +270,7 @@ export const ADVENT_DAYS: readonly AdventDayContent[] = [
       accent: "#d4a853",
       caption:
         "Cooks prepare a Victorian Christmas feast in a festive kitchen, working with oysters, poultry, and mixing bowls under evergreen garlands.",
-      // Save your landscape image as public/images/days/day-10.jpg and uncomment:
-      // imageUrl: "/images/days/day-10.jpg",
+      imageUrl: "/images/days/day-10.jpg",
     },
   },
   {
